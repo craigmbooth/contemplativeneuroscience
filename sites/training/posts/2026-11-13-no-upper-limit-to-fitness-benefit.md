@@ -3,7 +3,7 @@ title: "Fitter Patients Had Lower Death Rates at Every Level of Fitness, With No
 paper_title: "Association of Cardiorespiratory Fitness With Long-term Mortality Among Adults Undergoing Exercise Treadmill Testing"
 seo_title: "Is There an Upper Limit to the Benefits of Fitness?"
 date: 2026-11-13
-theme: [cardio]
+theme: [fitness-and-longevity]
 doi: 10.1001/jamanetworkopen.2018.3605
 paper:
   authors: ["Mandsager, K.", "Harb, S.", "Cremer, P.", "Phelan, D.", "Nissen, S. E.", "Jaber, W."]

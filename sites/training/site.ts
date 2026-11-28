@@ -20,8 +20,9 @@ export default {
   /** Parent themes, each with its own page; the sub-themes are placeholders to rename or replace. */
   themeGroups: [
     { parent: 'strength', themes: ['hypertrophy', 'training-volume', 'load-and-effort', 'strength-and-health'] },
-    { parent: 'cardio', themes: ['intervals'] },
-    { parent: 'supplements', themes: ['creatine'] },
+    { parent: 'cardio', themes: ['intervals', 'fitness-and-longevity', 'lifting-and-cardio'] },
+    { parent: 'supplements', themes: ['creatine', 'protein', 'caffeine'] },
+    { parent: 'recovery', themes: ['cold-and-heat'] },
   ],
   // No analyticsId or MailerLite form yet: set them up for this site and add them here.
   newsletter: {

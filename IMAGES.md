@@ -132,7 +132,7 @@ contemplative atmosphere
 
 ## Training Evidence
 
-*Draft direction, from five reference covers the site owner liked (cover art in the Waking Up meditation app). The style is mid-century modern abstraction. Describe it in prompts with the words below; never use another product's covers as style references or recreate a specific cover. Supplements and Creatine, all four Strength topics, the home banner and the logo have their final images; the Strength, Cardio and Intervals theme images are still placeholders in `sites/training/public/assets/images/`.*
+*Draft direction, from five reference covers the site owner liked (cover art in the Waking Up meditation app). The style is mid-century modern abstraction. Describe it in prompts with the words below; never use another product's covers as style references or recreate a specific cover. Supplements and Creatine, all four Strength topics, the home banner and the logo have their final images; the Strength, Cardio, Intervals, Fitness and Longevity, Lifting and Cardio, Protein, Caffeine, Recovery, and Cold and Heat theme images are still placeholders in `sites/training/public/assets/images/`.*
 
 ### What the References Have in Common
 
@@ -163,7 +163,7 @@ Abstract the sport into the shapes the references already use. Combine one flat 
 
 Keep the collage element free of notation: engravings of objects, concentric rings, ruled guide lines and contour lines work; molecule diagrams, chemical structures and labelled technical drawings don't, because Midjourney fills them with chemical symbols and lettering. For supplements especially, suggest the substance with shapes (dots, crystals, a scoop), not chemistry.
 
-Themes are grouped: three parents (Strength, Cardio, Supplements), each with sub-themes (`site.themeGroups` in `sites/training/site.ts`). A sub-theme's image should look related to its parent's, for example sharing the parent's leading ink: vermilion for Strength and its topics, mustard for Supplements and Creatine.
+Themes are grouped: four parents (Strength, Cardio, Supplements, Recovery), each with sub-themes (`site.themeGroups` in `sites/training/site.ts`). A sub-theme's image should look related to its parent's, for example sharing the parent's leading ink: vermilion for Strength and its topics, mustard for Supplements and its topics, sky blue for Cardio and its topics, teal for Recovery and its topics.
 
 | Theme (`theme_key`) | Motif ideas | Collage element ideas |
 |---|---|---|
@@ -174,8 +174,14 @@ Themes are grouped: three parents (Strength, Cardio, Supplements), each with sub
 | Strength Training and Health (`strength-and-health`), under Strength | **Made:** a tall vermilion bone-like column in front of a sky blue sun disc, standing on a navy half-moon on a thin horizon line | None: the flat shapes alone worked |
 | Cardio (`cardio`), parent | Running-track lanes as concentric arcs in coloured bands, under a sun disc; a profile repeated in staggered layers, like a motion echo | A Victorian chronophotography sequence of a runner; a faint heart-rate trace in fine ruled line |
 | Interval Training (`intervals`), under Cardio | Alternating tall and short bars or blocks in a rhythm, like a work-and-rest pattern; a sun disc cut into segments | A stopwatch dial engraving; a fine ruled chart of alternating peaks |
+| Fitness and Longevity (`fitness-and-longevity`), under Cardio | A long road or path of sky blue and teal bands curving away toward a low sun disc on the horizon | A faint unlabeled engraving of an hourglass |
+| Lifting and Cardio Together (`lifting-and-cardio`), under Cardio | Two interlocking rings, one vermilion (lifting) and one sky blue (cardio), overlapping where their inks mix | A faint fine-line engraving of a pair of gears meshing |
 | Supplements (`supplements`), parent | **Made:** a scoop seen from above as a large mustard disc holding a heap of sky blue and vermilion dots, with a navy handle. Leading ink: mustard | Concentric measuring rings and ruled guide lines, like an old engineering blueprint |
 | Creatine (`creatine`), under Supplements | **Made:** a stepped pyramid of mustard and ochre blocks, shading to navy on one side, under a large sky blue disc | A 19th-century mineralogy engraving of a single quartz crystal |
+| Protein (`protein`), under Supplements | A large mustard disc stacked over smaller burnt-orange and cream discs, like a column of scoops or eggs, balanced on a navy base | A faint 19th-century engraving of a wheat sheaf |
+| Caffeine (`caffeine`), under Supplements | A coffee bean reduced to two mustard half-ovals split by a curved navy seam, under three rising sky blue arcs like steam | A faint unlabeled engraving of a coffee plant branch |
+| Recovery (`recovery`), parent of Cold and Heat | A half-moon resting in a cradle of soft teal and dusty blue-grey arcs, calm and horizontal. Leading ink: teal | A faint engraving of a resting figure's outline reduced to a single curved line |
+| Cold and Heat (`cold-and-heat`), under Recovery | A disc split vertically, the left half teal with fine horizontal ripple lines (cold water), the right half vermilion with rising wavy lines (heat) | A faint unlabeled engraving of a thermometer |
 
 ### Avoid
 
@@ -208,7 +214,7 @@ Once a few covers exist that you like, use two or three of them as `--sref` styl
 
 **Style references (`--sref`) in practice:**
 
-- **Which images:** references from the same family, so siblings share inks and line work. Strength and its topics: `hypertrophy` and `strength-and-health` (vermilion). Supplements and Creatine: `supplements` and `creatine` (mustard). Cardio and Intervals: whichever of them is made first (sky blue).
+- **Which images:** references from the same family, so siblings share inks and line work. Strength and its topics: `hypertrophy` and `strength-and-health` (vermilion). Supplements and its topics (Creatine, Protein, Caffeine): `supplements` and `creatine` (mustard). Cardio and its topics (Intervals, Fitness and Longevity, Lifting and Cardio): whichever of them is made first (sky blue). Recovery and Cold and Heat: whichever is made first (teal).
 - **Order:** make a parent's image with its sub-themes' images as references, or the first of a family and then use it for the rest. Intervals waits for Cardio.
 - **Weight (`--sw`):** about 150 for a sibling in the same family; about 50 when borrowing only paper texture and print feel from another family (for example a Supplements image behind a Strength prompt).
 - **Ground:** references pull the ground colour with them. Cream references make a navy banner come out light, and the navy banner makes a cream theme image come out dark. When the ground differs, keep the weight low (80–100), state the ground firmly in the prompt and add the wrong ground to `--no` (`cream background`).

@@ -3,7 +3,7 @@ title: "Fitter Adults Had About Half the Risk of Early Death, and Lower Risk of 
 paper_title: "Cardiorespiratory fitness is a strong and consistent predictor of morbidity and mortality among adults: an overview of meta-analyses representing over 20.9 million observations from 199 unique cohort studies"
 seo_title: "Aerobic Fitness, Early Death and Chronic Disease"
 date: 2026-11-22
-theme: [cardio]
+theme: [fitness-and-longevity]
 doi: 10.1136/bjsports-2023-107849
 paper:
   authors: ["Lang, J. J.", "Prince, S. A.", "Merucci, K.", "Cadenas-Sanchez, C.", "Chaput, J.-P.", "Fraser, B. J.", "Manyanga, T.", "McGrath, R.", "Ortega, F. B.", "Singh, B.", "Tomkinson, G. R."]

@@ -3,7 +3,7 @@ title: "Protein Supplements Added a Small Amount of Muscle and Strength to Resis
 paper_title: "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults"
 seo_title: "Do Protein Supplements Add to Gains From Lifting?"
 date: 2026-11-20
-theme: [supplements, hypertrophy, strength]
+theme: [protein, hypertrophy, strength]
 doi: 10.1136/bjsports-2017-097608
 paper:
   authors: ["Morton, R. W.", "Murphy, K. T.", "McKellar, S. R.", "Schoenfeld, B. J.", "Henselmans, M.", "Helms, E.", "Aragon, A. A.", "Devries, M. C.", "Banfield, L.", "Krieger, J. W.", "Phillips, S. M."]

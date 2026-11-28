@@ -3,7 +3,7 @@ title: "Eating More Protein Added a Little Lean Mass to Lifting, Most Clearly at
 paper_title: "Systematic review and meta-analysis of protein intake to support muscle mass and function in healthy adults"
 seo_title: "How Much Protein Helps Lifters Gain Muscle? A Meta-Analysis"
 date: 2026-11-17
-theme: [hypertrophy, supplements]
+theme: [hypertrophy, protein]
 doi: 10.1002/jcsm.12922
 paper:
   authors: ["Nunes, E. A.", "Colenso-Semple, L.", "McKellar, S. R.", "Yau, T.", "Ali, M. U.", "Fitzpatrick-Lewis, D.", "Sherifali, D.", "Gaudichon, C.", "Tomé, D.", "Atherton, P. J.", "Robles, M. C.", "Naranjo-Modad, S.", "Braun, M.", "Landi, F.", "Phillips, S. M."]

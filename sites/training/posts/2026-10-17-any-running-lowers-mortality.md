@@ -3,7 +3,7 @@ title: "Runners Had a 27% Lower Risk of Death Than Non-Runners, With No Clear Ex
 paper_title: "Is running associated with a lower risk of all-cause, cardiovascular and cancer mortality, and is the more the better? A systematic review and meta-analysis"
 seo_title: "Running and Risk of Death: Is More Running Better?"
 date: 2026-10-17
-theme: [cardio]
+theme: [fitness-and-longevity]
 doi: 10.1136/bjsports-2018-100493
 paper:
   authors: ["Pedisic, Z.", "Shrestha, N.", "Kovalchik, S.", "Stamatakis, E.", "Liangruenrom, N.", "Grgic, J.", "Titze, S.", "Biddle, S. J. H.", "Bauman, A. E.", "Oja, P."]

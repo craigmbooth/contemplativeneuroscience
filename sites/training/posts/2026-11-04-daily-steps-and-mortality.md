@@ -3,7 +3,7 @@ title: "More Daily Steps Went With Lower Risk of Death, Leveling Off at 6,000–
 paper_title: "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts"
 seo_title: "How Many Steps a Day? Daily Steps and Risk of Death"
 date: 2026-11-04
-theme: [cardio]
+theme: [fitness-and-longevity]
 doi: 10.1016/s2468-2667(21)00302-9
 paper:
   authors: ["Paluch, A. E.", "Bajpai, S.", "Bassett, D. R.", "Carnethon, M. R.", "Ekelund, U.", "Evenson, K. R.", "Galuska, D. A.", "Jefferis, B. J.", "Kraus, W. E.", "Lee, I.-M.", "Matthews, C. E.", "Omura, J. D.", "Patel, A. V.", "Pieper, C. F.", "Rees-Punia, E.", "Dallmeier, D.", "Klenk, J.", "Whincup, P. H.", "Dooley, E. E.", "Pettee Gabriel, K.", "Palta, P.", "Pompeii, L. A.", "Chernofsky, A.", "Larson, M. G.", "Vasan, R. S.", "Spartano, N.", "Ballin, M.", "Nordström, P.", "Nordström, A.", "Anderssen, S. A.", "Hansen, B. H.", "Cochrane, J. A.", "Dwyer, T.", "Wang, J.", "Ferrucci, L.", "Liu, F.", "Schrack, J.", "Urbanek, J.", "Saint-Maurice, P. F.", "Yamamoto, N.", "Yoshitake, Y.", "Newton, R. L.", "Yang, S.", "Shiroma, E. J.", "Fulton, J. E."]

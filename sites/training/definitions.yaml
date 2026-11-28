@@ -621,3 +621,231 @@
   title: Yo-Yo Test
   name: "Yo-Yo Intermittent Recovery Test"
   def: "The Yo-Yo intermittent recovery test is a running test common in team sports. Runners shuttle back and forth over 20 meters at speeds set by audio beeps that get steadily faster, with a short recovery jog after each shuttle, until they can no longer keep up. The score is the total distance covered, a measure of the ability to repeat hard running efforts."
+
+- term: actigraphy
+  title: Actigraphy
+  def: "Actigraphy estimates sleep and wake from movement, recorded by a small motion sensor worn on the wrist, much like a fitness watch. It is cheap and can be worn at home for days at a time, but it infers sleep from stillness, so it is less precise than a full sleep study and can't tell sleep stages apart."
+  wiki: Actigraphy
+
+- term: adenosine
+  title: Adenosine
+  def: "Adenosine is a molecule made in the body that, among other roles, builds up in the brain during waking hours and promotes feelings of tiredness by binding to adenosine receptors on nerve cells. Caffeine has a similar shape and blocks those receptors, which is the main way it is thought to reduce fatigue and the sense of effort."
+  wiki: Adenosine
+
+- term: adenosine_receptor
+  title: Adenosine Receptors
+  def: "Adenosine is a substance in the body that dampens nerve activity and is thought to contribute to tiredness and fatigue. It acts through receptors on cells, mainly the A1 and A2A types in the brain. Caffeine has a similar shape and blocks these receptors, which is the main way it is thought to reduce fatigue."
+  wiki: Adenosine_receptor
+
+- term: allele
+  title: Allele
+  def: "An allele is one of the alternative versions of a gene or of a single spot in the DNA. Each person carries two alleles at each spot, one from each parent. A 'carrier' of an allele has at least one copy of it, so 'C allele carriers' covers people with the AC and CC genotypes."
+  wiki: Allele
+
+- term: amino_acid
+  title: Amino Acid
+  def: "Amino acids are the building blocks of proteins. Digestion breaks the protein in food down into amino acids, which are absorbed into the blood and used by tissues to build their own proteins, or broken down for energy. Some, the essential amino acids, can't be made by the body and must come from food."
+  wiki: Amino_acid
+
+- term: anabolic_window
+  title: Anabolic Window
+  def: "The anabolic window is the idea that there is a limited period just before or after a workout when eating protein (and sometimes carbohydrate) does the most to build muscle. How long such a window lasts, and whether it matters for long-term gains, is debated."
+  wiki: Nutrient_timing
+
+- term: blinding
+  title: Blinding
+  def: "Blinding means keeping people in a study from knowing which treatment they received, for example by giving a placebo capsule that looks identical to the real one. In a single-blind study the participants don't know; in a double-blind study the researchers running the tests don't know either. It matters because knowing, or guessing, that you've had the active treatment can change how hard you try and so the result."
+  wiki: Blinded_experiment
+
+- term: c_reactive_protein
+  title: C-Reactive Protein
+  name: "C-Reactive Protein (CRP)"
+  def: "C-reactive protein is a protein the liver releases into the blood in response to inflammation. Its level is a common blood test for inflammation, rising after infection or injury and, more modestly, after very hard or damaging exercise."
+  wiki: C-reactive_protein
+
+- term: circadian_rhythm
+  title: Circadian Rhythm
+  def: "A circadian rhythm is the body's roughly 24-hour internal cycle, which rises and falls through the day and night whether or not a person sleeps. It shapes when people feel alert or sleepy and drives daily swings in body temperature and hormone levels. In sport research it is one reason performance on many tests varies with the time of day."
+  wiki: Circadian_rhythm
+
+- term: cold_water_immersion
+  title: Cold-Water Immersion
+  def: "Cold-water immersion, often called an ice bath, means sitting or standing in cold water for a few minutes, usually soon after exercise. Studies typically use water between about 5 and 20 °C for anywhere from a couple of minutes to half an hour. Athletes use it in the hope of easing soreness and recovering faster."
+  wiki: Ice_bath
+
+- term: compression_garment
+  title: Compression Garment
+  def: "A compression garment is tight-fitting clothing, such as socks, tights or sleeves, that squeezes the limb it covers. Athletes wear them during or after exercise in the hope of reducing swelling and soreness and speeding recovery."
+  wiki: Compression_garment
+
+- term: concurrent_training
+  title: Concurrent Training
+  def: "Concurrent training means doing both resistance (strength) training and endurance (cardio) training in the same program, sometimes in the same session. A long-standing concern is the interference effect: smaller gains in strength, power or muscle size than from resistance training alone. How large that interference is, and what reduces it, is still debated."
+
+- term: contrast_water_therapy
+  title: Contrast Water Therapy
+  def: "Contrast water therapy means switching back and forth between hot and cold water, for example a minute or two in a hot bath, then a minute in a cold one, repeated several times. It is used after exercise in the hope of easing soreness and speeding recovery. It is also called a contrast bath."
+  wiki: Contrast_bath_therapy
+
+- term: creatine_kinase
+  title: Creatine Kinase
+  name: "Creatine Kinase (CK)"
+  def: "Creatine kinase is an enzyme found mainly inside muscle cells. After hard or unaccustomed exercise it leaks into the blood, so its level in a blood sample is used as an indirect marker of muscle damage. The level varies a lot from person to person and doesn't map neatly onto how damaged or sore a muscle is."
+  wiki: Creatine_kinase
+
+- term: cryotherapy
+  title: Cryotherapy
+  def: "In sports recovery, cryotherapy usually means whole-body or partial-body exposure to very cold air, often far below freezing, for a few minutes in a chamber or cabin. The term is also used more broadly for any cold treatment, such as ice packs or ice baths."
+  wiki: Cryotherapy
+
+- term: cyp1a2
+  title: CYP1A2
+  name: "Cytochrome P450 1A2 (CYP1A2)"
+  def: "CYP1A2 is a liver enzyme, and the gene that codes for it, that breaks down caffeine and a number of medicines. It handles most of the caffeine the body clears. A common variant in the CYP1A2 gene (rs762551) has been used to sort people into 'fast' and 'slow' caffeine metabolizers."
+  wiki: CYP1A2
+
+- term: double_blind
+  title: Double-Blind
+  def: "In a double-blind study, neither the participants nor the researchers running the tests know who is receiving the real treatment and who the placebo. This stops expectations, on either side, from shaping the results. Identical-looking capsules are a common way to achieve it in supplement research."
+  wiki: Blinded_experiment
+
+- term: drug_tolerance
+  title: Tolerance
+  name: "Drug Tolerance"
+  def: "Tolerance is a drug's weakening effect when it is taken repeatedly, so that the same dose does less than it did at first. It can be partial, with some effect remaining, or complete. In exercise research the question is whether a supplement taken every day keeps improving performance as much as the first dose did."
+  wiki: Drug_tolerance
+
+- term: electrical_muscle_stimulation
+  title: Electrical Muscle Stimulation
+  def: "Electrical muscle stimulation makes a muscle contract by passing pulses of current through electrodes on the skin. Unlike a voluntary effort, it can drive all the stimulated fibers at once, so researchers use it to control exactly how hard a muscle works. Combined with forced lengthening of the muscle, it causes much more severe damage than ordinary exercise."
+  wiki: Electrical_muscle_stimulation
+
+- term: essential_amino_acid
+  title: Essential Amino Acid
+  def: "Amino acids are the building blocks of protein. Nine of them are essential: the body can't make them, so they have to come from food. Leucine is one of them."
+  wiki: Essential_amino_acid
+
+- term: exercise_induced_muscle_damage
+  title: Exercise-Induced Muscle Damage
+  name: "Exercise-Induced Muscle Damage (EIMD)"
+  def: "Exercise-induced muscle damage is the temporary damage to muscle fibers that follows hard or unaccustomed exercise, especially exercise in which muscles lengthen under load. It shows up as soreness, swelling, a loss of strength and power, and muscle proteins such as creatine kinase leaking into the blood. It usually clears within about a week."
+  wiki: Muscle_damage
+
+- term: foam_rolling
+  title: Foam Rolling
+  def: "Foam rolling is a form of self-massage in which a person rolls a muscle back and forth over a firm foam cylinder, using their body weight to press on it. Handheld roller massagers, bars or sticks with rollers, are pressed onto the muscle with the arms instead. It is used as part of a warm-up or to aid recovery after hard exercise."
+  wiki: Foam_roller
+
+- term: genotype
+  title: Genotype
+  def: "A genotype is the particular version of a gene, or of a spot in the DNA, that a person carries. Because we inherit one copy from each parent, a genotype at a single spot is written as two letters, such as AA, AC or CC. Studies group people by genotype to see whether those versions go with differences in how they respond to a drug, food or training."
+  wiki: Genotype
+
+- term: heat_shock_protein
+  title: Heat Shock Protein
+  name: "Heat Shock Protein (HSP)"
+  def: "Heat shock proteins are a family of proteins that cells make more of when stressed by heat, damage or other strains. They help other proteins keep or regain their proper shape, which is thought to protect cells and help them recover. They are named by their size, as in HSP27 and HSP70."
+  wiki: Heat_shock_protein
+
+- term: interleukin_10
+  title: Interleukin-10
+  name: "Interleukin-10 (IL-10)"
+  def: "Interleukin-10 is a signaling molecule (a cytokine) that dampens inflammation. After an injury it tends to rise in the later phase of healing, as the tissue moves from clearing away damage to rebuilding."
+  wiki: Interleukin_10
+
+- term: interleukin_6
+  title: Interleukin-6
+  name: "Interleukin-6 (IL-6)"
+  def: "Interleukin-6 is a signaling molecule (a cytokine) that cells release during inflammation, and working muscles also release it during and after exercise. Its level in the blood is used as a marker of inflammation, so a rise after exercise is partly a normal response to the exercise itself."
+  wiki: Interleukin_6
+
+- term: isotopic_labeling
+  title: Stable Isotope Tracer
+  def: "A stable isotope tracer is a molecule, such as an amino acid, in which some atoms are swapped for heavier, non-radioactive versions (for example carbon-13 instead of carbon-12). Because the labeled molecules can be told apart in blood and tissue samples, researchers can follow where they go and how fast, for instance how quickly amino acids are built into muscle protein. Protein can also be labeled at the source by giving the tracer to a cow, whose milk then carries it."
+  wiki: Isotopic_labeling
+
+- term: leucine
+  title: Leucine
+  def: "Leucine is an essential amino acid, one of the three branched-chain amino acids along with isoleucine and valine. Besides being a building block of protein, it acts as a signal that helps switch on muscle protein synthesis after a meal. Milk, meat and eggs are rich in it."
+  wiki: Leucine
+
+- term: mean_difference
+  title: Mean Difference
+  def: "A mean difference is the gap between the average result in one group and the average in another, in the units of the measure itself, such as points on a soreness scale. In a meta-analysis, each study's mean difference is combined into a weighted average, with larger and more precise studies counting for more. Because it keeps the original units, it is easy to read when every study used the same scale."
+  wiki: Mean_difference
+
+- term: mtor
+  title: mTOR
+  name: "Mechanistic Target of Rapamycin (mTOR)"
+  def: "mTOR is a protein inside cells that acts as a switch for growth, turning on protein synthesis when nutrients such as amino acids, and signals from exercise, are available. Researchers often measure its activity in muscle samples as a sign that muscle building has been switched on. That signal is not the same as the amount of protein actually built."
+  wiki: MTOR
+
+- term: muscle_protein_synthesis
+  title: Muscle Protein Synthesis
+  def: "Muscle protein synthesis is the process by which muscle cells build new proteins from amino acids. Muscle is constantly rebuilt, so it grows when synthesis outpaces breakdown over time and shrinks when it falls behind. Lab studies usually measure it as a rate over a few hours after a meal or a workout, which is a short-term signal rather than a measure of muscle growth."
+  wiki: Protein_biosynthesis
+
+- term: myofibril
+  title: Myofibril
+  def: "Myofibrils are the long chains of contractile proteins packed inside each muscle fiber, the machinery that makes muscle contract. Myofibrillar protein synthesis, the rate at which these proteins are built, is often used in studies of exercise and nutrition as the measure most relevant to muscle growth."
+  wiki: Myofibril
+
+- term: myoglobin
+  title: Myoglobin
+  def: "Myoglobin is a protein inside muscle cells that stores oxygen for the muscle to use. When muscle fibers are damaged it leaks into the blood, so a high blood level is used as a marker of muscle damage. Like creatine kinase, it is an indirect sign: the level also depends on how quickly it is cleared from the blood."
+  wiki: Myoglobin
+
+- term: nf_kb
+  title: NF-κB
+  name: "Nuclear Factor Kappa B (NF-κB)"
+  def: "NF-κB is a protein inside cells that switches on genes involved in inflammation. In muscle it is also linked to muscle breakdown. Researchers often measure its activated (phosphorylated) form in a tissue sample as a sign of how much inflammatory signaling is going on."
+  wiki: NF-κB
+
+- term: polysomnography
+  title: Polysomnography
+  def: "Polysomnography is an overnight sleep study that records brain waves, eye and muscle movements, breathing and heart rhythm. It is the most accurate way to measure how long someone slept and how much time they spent in each stage of sleep. Because it needs sensors and usually a sleep lab, research studies often use simpler methods instead."
+  wiki: Polysomnography
+
+- term: range_of_motion
+  title: Range of Motion
+  def: "Range of motion is how far a joint can move in a given direction, usually measured in degrees, such as how far the knee can bend. Exercise studies measure it as a sign of flexibility, alongside simpler tests such as the sit-and-reach."
+  wiki: Range_of_motion
+
+- term: rate_of_force_development
+  title: Rate of Force Development
+  name: "Rate of Force Development (RFD)"
+  def: "Rate of force development (RFD) is how quickly a muscle can build up force at the start of a contraction, usually measured as the rise in force over the first fraction of a second of a maximal push against a fixed resistance. It is a measure of explosive strength, distinct from maximal strength, which is the most force a muscle can produce given as long as it needs."
+  wiki: Rate_of_force_development
+
+- term: single_nucleotide_polymorphism
+  title: Single Nucleotide Polymorphism
+  name: "Single Nucleotide Polymorphism (SNP)"
+  def: "A single nucleotide polymorphism (SNP, pronounced 'snip') is a spot in the DNA where people commonly differ by a single letter of the genetic code, for example an A in some people and a C in others. Each SNP has a catalog number beginning with 'rs'. Some SNPs change how a gene works, which can affect traits such as how fast the body breaks down a drug."
+  wiki: Single-nucleotide_polymorphism
+
+- term: sucra
+  title: SUCRA
+  name: "Surface Under the Cumulative Ranking Curve (SUCRA)"
+  def: "SUCRA is a score used in network meta-analyses to rank treatments, from 0% to 100%. A treatment certain to be the best would score 100% and one certain to be the worst 0%. It reflects how likely each treatment is to rank near the top, not how much better it is than the others, so a high score can hide small or uncertain differences."
+  wiki: Network_meta-analysis
+
+- term: time_to_exhaustion
+  title: Time to Exhaustion
+  def: "A time-to-exhaustion test asks people to keep exercising at a fixed pace or power, for example running on a treadmill at a set speed, until they can no longer keep it up. The score is how long they lasted. It measures endurance capacity, but unlike a race there is no finish line, and scores tend to vary more from one attempt to the next than in a time trial."
+
+- term: time_trial
+  title: Time Trial
+  def: "In exercise research, a time trial asks people to cover a set distance, or do a set amount of work, as fast as they can, choosing their own pace. The score is the time taken. Because it works like a race, it is often seen as closer to real competition than a test to exhaustion."
+  wiki: Time_trial
+
+- term: vegf
+  title: VEGF
+  name: "Vascular Endothelial Growth Factor (VEGF)"
+  def: "VEGF is a signaling protein that encourages the growth of new blood vessels. In muscle research its level is used as a sign of how strongly the tissue is signaling for new capillaries, for example during training or healing."
+  wiki: Vascular_endothelial_growth_factor
+
+- term: visual_analog_scale
+  title: Visual Analog Scale
+  name: "Visual Analog Scale (VAS)"
+  def: "A visual analog scale is a simple way to rate a feeling such as pain or soreness: a person marks a point on a line, often 100 mm long, between two extremes such as \"no soreness\" and \"worst soreness imaginable\". The distance from the start of the line gives the score. It is quick and widely used, but it is a self-report, so it depends on how each person interprets the line."
+  wiki: Visual_analogue_scale

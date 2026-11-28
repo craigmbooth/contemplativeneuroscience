@@ -3,7 +3,7 @@ title: "Across 21 Meta-Analyses, Caffeine Beat Placebo by Modest Margins for End
 paper_title: "Wake up and smell the coffee: caffeine supplementation and exercise performance—an umbrella review of 21 published meta-analyses"
 seo_title: "Does Caffeine Improve Exercise Performance?"
 date: 2026-11-02
-theme: [supplements, strength, cardio]
+theme: [caffeine, strength, cardio]
 doi: 10.1136/bjsports-2018-100278
 paper:
   authors: ["Grgic, J.", "Grgic, I.", "Pickering, C.", "Schoenfeld, B. J.", "Bishop, D. J.", "Pedisic, Z."]

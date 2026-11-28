@@ -3,7 +3,7 @@ title: "Five Years of Exercise Training Didn't Lower Deaths in Older Adults Vers
 paper_title: "Effect of exercise training for five years on all cause mortality in older adults—the Generation 100 study: randomised controlled trial"
 seo_title: "Interval Training and Survival in Older Adults: 5-Year Trial"
 date: 2026-11-21
-theme: [intervals, cardio]
+theme: [intervals, fitness-and-longevity]
 doi: 10.1136/bmj.m3485
 paper:
   authors: ["Stensvold, D.", "Viken, H.", "Steinshamn, S. L.", "Dalen, H.", "Støylen, A.", "Loennechen, J. P.", "Reitlo, L. S.", "Zisko, N.", "Bækkerud, F. H.", "Tari, A. R.", "Sandbakk, S. B.", "Carlsen, T.", "Ingebrigtsen, J. E.", "Lydersen, S.", "Mattsson, E.", "Anderssen, S. A.", "Fiatarone Singh, M. A.", "Coombes, J. S.", "Skogvoll, E.", "Vatten, L. J.", "Helbostad, J. L.", "Rognmo, Ø.", "Wisløff, U."]

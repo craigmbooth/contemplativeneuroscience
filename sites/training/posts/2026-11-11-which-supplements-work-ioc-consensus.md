@@ -3,7 +3,7 @@ title: "An IOC Expert Panel Found Good Performance Evidence for Only a Few Suppl
 paper_title: "IOC consensus statement: dietary supplements and the high-performance athlete"
 seo_title: "Which Supplements Work? The IOC Consensus Statement"
 date: 2026-11-11
-theme: [supplements, creatine]
+theme: [supplements, creatine, caffeine, protein]
 doi: 10.1136/bjsports-2018-099027
 paper:
   authors: ["Maughan, R. J.", "Burke, L. M.", "Dvorak, J.", "Larson-Meyer, D. E.", "Peeling, P.", "Phillips, S. M.", "Rawson, E. S.", "Walsh, N. P.", "Garthe, I.", "Geyer, H.", "Meeusen, R.", "van Loon, L. J. C.", "Shirreffs, S. M.", "Spriet, L. L.", "Stuart, M.", "Vernec, A.", "Currell, K.", "Ali, V. M.", "Budgett, R. G. M.", "Ljungqvist, A.", "Mountjoy, M.", "Pitsiladis, Y. P.", "Soligard, T.", "Erdener, U.", "Engebretsen, L."]

@@ -3,7 +3,7 @@ title: "Death Rates Were Lower With More Leisure Exercise up to 3–5 Times the 
 paper_title: "Leisure Time Physical Activity and Mortality: A Detailed Pooled Analysis of the Dose-Response Relationship"
 seo_title: "How Much Exercise Is Enough for a Longer Life?"
 date: 2026-10-26
-theme: [cardio]
+theme: [fitness-and-longevity]
 doi: 10.1001/jamainternmed.2015.0533
 paper:
   authors: ["Arem, H.", "Moore, S. C.", "Patel, A.", "Hartge, P.", "Berrington de Gonzalez, A.", "Visvanathan, K.", "Campbell, P. T.", "Freedman, M.", "Weiderpass, E.", "Adami, H. O.", "Linet, M. S.", "Lee, I.-M.", "Matthews, C. E."]
