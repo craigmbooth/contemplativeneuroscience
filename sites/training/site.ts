@@ -19,7 +19,7 @@ export default {
   startHere: [],
   /** Parent themes, each with its own page; the sub-themes are placeholders to rename or replace. */
   themeGroups: [
-    { parent: 'strength', themes: ['muscle'] },
+    { parent: 'strength', themes: ['hypertrophy', 'training-volume', 'load-and-effort', 'strength-and-health'] },
     { parent: 'cardio', themes: ['intervals'] },
     { parent: 'supplements', themes: ['creatine'] },
   ],

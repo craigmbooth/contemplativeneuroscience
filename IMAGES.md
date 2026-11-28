@@ -25,11 +25,12 @@ Missing paintings fall back to `default-theme.webp`, a flat grey placeholder. It
 ### Preparing a Generated Image
 
 1. Generate square (`--ar 1:1`) and upscale.
-2. Save the painting as an 800×800 WebP at quality 80, and a 240×240 thumbnail with the same name in `thumbs/`. From the repo root, with the project's own sharp:
+2. If the image came back with strips of bare paper or a border at its edges, crop them off (keeping it square) before resizing; sharp's `extract({ left, top, width, height })` does it.
+3. Save the painting as an 800×800 WebP at quality 80, and a 240×240 thumbnail with the same name in `thumbs/`. From the repo root, with the project's own sharp:
    ```bash
    node -e "const s=require('sharp'); const [i,k]=process.argv.slice(1); s(i).resize(800,800).webp({quality:80}).toFile('sites/contemplative/public/assets/images/themes/'+k+'.webp'); s(i).resize(240,240).webp({quality:80}).toFile('sites/contemplative/public/assets/images/themes/thumbs/'+k+'.webp')" input.png <theme_key>
    ```
-3. Set `image_format: webp` in the theme's front matter, then build: the share cards regenerate from the new painting.
+4. Set `image_format: webp` in the theme's front matter, then build: the share cards regenerate from the new painting.
 
 ## Contemplative Neuroscience
 
@@ -131,7 +132,7 @@ contemplative atmosphere
 
 ## Training Evidence
 
-*Draft direction, from five reference covers the site owner liked (cover art in the Waking Up meditation app). The style is mid-century modern abstraction. Describe it in prompts with the words below; never use another product's covers as style references or recreate a specific cover. Supplements and Creatine have their final images (prompts below); the other theme images, the banner and the logo are still placeholders in `sites/training/public/assets/images/`.*
+*Draft direction, from five reference covers the site owner liked (cover art in the Waking Up meditation app). The style is mid-century modern abstraction. Describe it in prompts with the words below; never use another product's covers as style references or recreate a specific cover. Supplements and Creatine, and all four Strength topics, have their final images; the other theme images, the banner and the logo are still placeholders in `sites/training/public/assets/images/`.*
 
 ### What the References Have in Common
 
@@ -162,12 +163,15 @@ Abstract the sport into the shapes the references already use. Combine one flat 
 
 Keep the collage element free of notation: engravings of objects, concentric rings, ruled guide lines and contour lines work; molecule diagrams, chemical structures and labelled technical drawings don't, because Midjourney fills them with chemical symbols and lettering. For supplements especially, suggest the substance with shapes (dots, crystals, a scoop), not chemistry.
 
-Themes are grouped: three parents (Strength, Cardio, Supplements), each with sub-themes (`site.themeGroups` in `sites/training/site.ts`). A sub-theme's image should look related to its parent's, for example sharing the parent's leading ink.
+Themes are grouped: three parents (Strength, Cardio, Supplements), each with sub-themes (`site.themeGroups` in `sites/training/site.ts`). A sub-theme's image should look related to its parent's, for example sharing the parent's leading ink: vermilion for Strength and its topics, mustard for Supplements and Creatine.
 
 | Theme (`theme_key`) | Motif ideas | Collage element ideas |
 |---|---|---|
 | Strength Training (`strength`), parent | A barbell seen end-on as stacked concentric discs (the plates), or a long horizontal bar with discs at each end balanced over a triangle | A fine technical drawing of a lever and fulcrum; a 19th-century anatomical engraving of an arm |
-| Building Muscle (`muscle`), under Strength | Bundles of parallel bands curving into a half-moon, like muscle fibres; stacked arcs growing in size | An old anatomical engraving of a muscle, cropped into a circle |
+| Muscle Hypertrophy (`hypertrophy`), under Strength | **Made:** a wave of fine vermilion fibre lines curling into a half-moon over a navy hill, a small sky blue disc in its curl | A faint engraving of muscle fibres, cropped into a circle |
+| Training Volume and Frequency (`training-volume`), under Strength | **Made:** two towers of vermilion and mustard plates, one taller, on a slate blue ground (cropped from the original to remove cream strips at the sides) | A small engraving of a metronome |
+| Load and Effort (`load-and-effort`), under Strength | **Made:** a large navy disc pressing down on a vermilion arch over pale blue, on a mustard triangle | An engraved coiled spring, squeezed between the disc and the triangle |
+| Strength Training and Health (`strength-and-health`), under Strength | **Made:** a tall vermilion bone-like column in front of a sky blue sun disc, standing on a navy half-moon on a thin horizon line | None: the flat shapes alone worked |
 | Cardio (`cardio`), parent | Running-track lanes as concentric arcs in coloured bands, under a sun disc; a profile repeated in staggered layers, like a motion echo | A Victorian chronophotography sequence of a runner; a faint heart-rate trace in fine ruled line |
 | Interval Training (`intervals`), under Cardio | Alternating tall and short bars or blocks in a rhythm, like a work-and-rest pattern; a sun disc cut into segments | A stopwatch dial engraving; a fine ruled chart of alternating peaks |
 | Supplements (`supplements`), parent | **Made:** a scoop seen from above as a large mustard disc holding a heap of sky blue and vermilion dots, with a navy handle. Leading ink: mustard | Concentric measuring rings and ruled guide lines, like an old engineering blueprint |
@@ -175,7 +179,7 @@ Themes are grouped: three parents (Strength, Cardio, Supplements), each with sub
 
 ### Avoid
 
-Recreating or closely imitating any existing cover or artist; photographs or realistic renders of athletes or gyms; faces with features; glossy 3D, neon or gradients that glow; clip-art icons (dumbbell emoji style); more than one focal motif; busy backgrounds; text, letters, numbers or watermarks; chemical symbols, formulas or molecule diagrams; borders, margins, mats or a visible paper edge (the print runs full-bleed, with the paper filling the image to every edge); drop shadows.
+Recreating or closely imitating any existing cover or artist; photographs or realistic renders of athletes or gyms; faces with features; glossy 3D, neon or gradients that glow; clip-art icons (dumbbell emoji style); more than one focal motif; busy backgrounds; text, letters, numbers or watermarks; chemical symbols, formulas or molecule diagrams; borders, margins, mats or a visible paper edge; mockups (the print framed, on a wall or in a room) (the print runs full-bleed, with the paper filling the image to every edge); drop shadows.
 
 ### Placements
 
@@ -189,66 +193,66 @@ Recreating or closely imitating any existing cover or artist; photographs or rea
 Order: **medium and era, motif, collage element, palette, composition, texture**, then the parameters. Name the inks.
 
 ```
-full-bleed mid-century modern abstract screen print, <one geometric motif standing in for the theme>, collaged with <one vintage
+flat straight-on scan of a full-bleed mid-century modern abstract screen print, the artwork alone filling the whole image, <one geometric motif standing in for the theme>, collaged with <one vintage
 scientific engraving or technical drawing>, limited palette of <3–4 inks, e.g. vermilion red, mustard yellow and sky
 blue> with deep navy on aged cream paper that fills the entire frame edge to edge, bold centered motif with open space
 around it, flat color, subtle paper grain, speckled worn ink, slight print misregistration, 1960s hard-edge painting
-and Swiss poster design
---ar 1:1 --no border, margin, paper edge, mat, frame, vignette, torn edge, photograph, 3d render, glossy, neon, glow,
+and Swiss graphic design
+--ar 1:1 --no border, margin, paper edge, mat, frame, mockup, room, wall, interior, furniture, gallery, hanging, easel, perspective, shadow, vignette, torn edge, photograph, 3d render, glossy, neon, glow,
 text, letters, numbers, chemical symbols, formulas, molecules, labels, logo, watermark, faces
 ```
 
-"Full-bleed" at the start, "fills the entire frame edge to edge", "open space around it" (never "wide margins", which produces a border) and the border words in `--no` keep the paper running to the edge. The prompts here are wrapped for reading; paste each as one line.
+"Full-bleed" at the start, "fills the entire frame edge to edge", "open space around it" (never "wide margins", which produces a border) and the border words in `--no` keep the paper running to the edge. Words like "print" and "poster" also tempt Midjourney into mockups: the artwork framed, hung on a wall or sitting in a room. "Flat straight-on scan of … the artwork alone filling the whole image", "Swiss graphic design" (not "Swiss poster design") and the room words in `--no` prevent that. If mockups persist, add `--style raw`. The prompts here are wrapped for reading; paste each as one line.
 
 Once a few covers exist that you like, use two or three of them as `--sref` style references to keep the set consistent (only images made for this site, never the reference covers). Generate several, and pick the one that reads at 240px and keeps the motif inside the middle two-thirds.
 
 **Example: Strength**
 
 ```
-full-bleed mid-century modern abstract screen print, a barbell seen end-on as three stacked concentric discs balanced on a narrow
+flat straight-on scan of a full-bleed mid-century modern abstract screen print, the artwork alone filling the whole image, a barbell seen end-on as three stacked concentric discs balanced on a narrow
 vermilion triangle, collaged with a faint 19th-century technical drawing of a lever and fulcrum in fine black line,
 limited palette of vermilion red, mustard yellow and sky blue with deep navy on aged cream paper that fills the
 entire frame edge to edge, bold centered motif with open space around it, flat color, subtle paper grain, speckled
-worn ink, slight print misregistration, 1960s hard-edge painting and Swiss poster design
---ar 1:1 --no border, margin, paper edge, mat, frame, vignette, torn edge, photograph, 3d render, glossy, neon, glow,
+worn ink, slight print misregistration, 1960s hard-edge painting and Swiss graphic design
+--ar 1:1 --no border, margin, paper edge, mat, frame, mockup, room, wall, interior, furniture, gallery, hanging, easel, perspective, shadow, vignette, torn edge, photograph, 3d render, glossy, neon, glow,
 text, letters, numbers, chemical symbols, formulas, molecules, labels, logo, watermark, faces
 ```
 
 **Example: Cardio**
 
 ```
-full-bleed mid-century modern abstract screen print, a runner in profile reduced to flat geometric shapes and repeated five
+flat straight-on scan of a full-bleed mid-century modern abstract screen print, the artwork alone filling the whole image, a runner in profile reduced to flat geometric shapes and repeated five
 times in staggered overlapping layers like a motion echo, each layer a different ink, beneath a large sky blue sun
 disc, collaged with a faint Victorian chronophotography strip, limited palette of sky blue, burnt orange, mustard and
 teal with deep navy on aged cream paper that fills the entire frame edge to edge, bold centered motif, flat color,
 paper grain, speckled worn ink
---ar 1:1 --no border, margin, paper edge, mat, frame, vignette, torn edge, photograph, 3d render, glossy, neon, glow,
+--ar 1:1 --no border, margin, paper edge, mat, frame, mockup, room, wall, interior, furniture, gallery, hanging, easel, perspective, shadow, vignette, torn edge, photograph, 3d render, glossy, neon, glow,
 text, letters, numbers, logo, watermark, facial features
 ```
 
 **Example: Supplements** (the prompt behind the current image)
 
 ```
-full-bleed mid-century modern abstract screen print, a scoop seen from above as a large mustard yellow disc holding
+flat straight-on scan of a full-bleed mid-century modern abstract screen print, the artwork alone filling the whole image, a scoop seen from above as a large mustard yellow disc holding
 a small heap of sky blue and vermilion dots, with a short thick navy arc for the handle, collaged with a faint
 fine-line technical drawing of concentric measuring rings and ruled guide lines like an old engineering blueprint,
 limited palette of mustard yellow, sky blue and vermilion red with deep navy on aged cream paper that fills the
 entire frame edge to edge, bold centered motif with open space around it, flat color, subtle paper grain, speckled
-worn ink, slight print misregistration, 1960s hard-edge painting and Swiss poster design
---ar 1:1 --no border, margin, paper edge, mat, frame, vignette, torn edge, photograph, 3d render, glossy, neon, glow,
+worn ink, slight print misregistration, 1960s hard-edge painting and Swiss graphic design
+--ar 1:1 --no border, margin, paper edge, mat, frame, mockup, room, wall, interior, furniture, gallery, hanging, easel, perspective, shadow, vignette, torn edge, photograph, 3d render, glossy, neon, glow,
 text, letters, numbers, chemical symbols, formulas, molecules, labels, logo, watermark, faces
 ```
 
 **Example: Creatine** (the prompt behind the current image)
 
 ```
-full-bleed mid-century modern abstract screen print, a stepped pyramid of small stacked squares and faceted crystal
+flat straight-on scan of a full-bleed mid-century modern abstract screen print, the artwork alone filling the whole image, a stepped pyramid of small stacked squares and faceted crystal
 shapes in mustard yellow and ochre, rising beneath a large sky blue disc, collaged with a faint 19th-century
 mineralogy engraving of a single quartz crystal in fine black line, limited palette of mustard yellow, ochre and sky
 blue with deep navy on aged cream paper that fills the entire frame edge to edge, bold centered motif with open
 space around it, flat color, subtle paper grain, speckled worn ink, slight print misregistration, 1960s hard-edge
-painting and Swiss poster design
---ar 1:1 --no border, margin, paper edge, mat, frame, vignette, torn edge, photograph, 3d render, glossy, neon, glow,
+painting and Swiss graphic design
+--ar 1:1 --no border, margin, paper edge, mat, frame, mockup, room, wall, interior, furniture, gallery, hanging, easel, perspective, shadow, vignette, torn edge, photograph, 3d render, glossy, neon, glow,
 text, letters, numbers, chemical symbols, formulas, molecules, labels, logo, watermark, powder, spoon, faces
 ```
 
