@@ -66,6 +66,8 @@ src/
 
 ## Writing Posts
 
+**Firm rule: never write a summary without the paper's full text.** Not from the abstract, a press release, a news story, another paper's or a database's description of it, or memory. This holds on both sites, for new posts, for substantive revisions and for theme research summaries, and for subagents too (put it in their briefs). Free full text means a legal copy: the publisher's open-access version, PubMed Central or Europe PMC, or an author's repository copy; don't work around bot checks or paywalls. If you can't get it, stop, say so, and add the paper to the site's papers-wanted list (`PAPERS_WANTED.md` for Contemplative Neuroscience, `PAPERS_WANTED_EXERCISE.md` for Training Evidence) so the owner can supply a PDF. Abstract-level notes are fine in those lists, marked as such, but never in a post.
+
 **Read `STYLE.md` before writing or editing a summary or a theme's research summary.** It is the style guide for both sites: voice, what goes in each section and in the front matter, numbers and statistics, causal language and caveats, conflicts of interest, quotes, figure captions, glossary use, and checking against the full text. This section covers the mechanics.
 
 Copy `sites/contemplative/posts/_template_post.md`. Glossary tooltips use markdown directives:

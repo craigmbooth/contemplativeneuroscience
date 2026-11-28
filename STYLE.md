@@ -10,7 +10,7 @@ Each post explains one peer-reviewed paper to a curious reader without a science
 
 Three principles come before everything else:
 
-1. **Accuracy against the full text.** Every number, method detail and claim comes from the paper itself, not the abstract, a press release or memory. If the full text can't be obtained, the paper goes in `PAPERS_WANTED.md` instead of being written up.
+1. **Accuracy against the full text. This is a firm rule, not a preference.** Never write or revise a summary from anything but the full paper: not the abstract, a press release, a news story, another paper's description of it, or memory. Every number, method detail and claim comes from the paper itself, including its tables and supplements. If the full text can't be obtained legally, the paper isn't written up: it goes in the site's papers-wanted list (`PAPERS_WANTED.md`, or `PAPERS_WANTED_EXERCISE.md` for Training Evidence) until a PDF turns up.
 2. **Proportion.** Say how big an effect was, how certain it is and what the design can and can't show. Don't make a result sound bigger, more causal or more general than it is, and don't make it sound smaller either.
 3. **Report the paper, attributed.** Say what the authors did and claim, and mark it as theirs ("the authors suggest", "they argue"). When the paper describes other studies, say that it does ("the authors cite X as finding…") rather than restating its account as fact. Don't use a post to correct or argue with figures the paper cites from elsewhere.
 
