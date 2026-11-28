@@ -70,3 +70,554 @@
   name: "Body Mass Index (BMI)"
   def: "Body mass index (BMI) is a person's weight in kilograms divided by the square of their height in meters. Adults with a BMI of 25 to 29.9 are classed as overweight and 30 or more as obese. It is a quick screening measure that does not distinguish fat from muscle."
   wiki: Body_mass_index
+
+- term: accelerometer
+  title: Accelerometer
+  def: "An accelerometer is a small sensor that records movement by measuring changes in speed and direction many times a second. Worn on the hip, wrist or thigh, it lets researchers count steps and estimate how much time people spend active or sitting without relying on their memory. Different devices and wear locations can give somewhat different counts for the same walking."
+  wiki: Accelerometer
+
+- term: adductor_magnus
+  title: Adductor Magnus
+  def: "The adductor magnus is the largest of the adductor muscles on the inner thigh. The adductors are best known for drawing the leg in toward the body's midline, but the adductor magnus also works as a strong hip extensor, helping to straighten the hip alongside the gluteus maximus and hamstrings."
+  wiki: Adductor_magnus_muscle
+
+- term: aerobic_exercise
+  title: Aerobic Exercise
+  def: "Aerobic exercise is continuous, rhythmic activity such as walking, running, cycling or swimming that raises the heart rate and breathing for an extended time, using oxygen to fuel the muscles. It mainly trains the heart, lungs and endurance, whereas resistance training mainly builds strength and muscle."
+  wiki: Aerobic_exercise
+
+- term: amstar_2
+  title: AMSTAR 2
+  name: "AMSTAR 2 (Assessing the Methodological Quality of Systematic Reviews 2)"
+  def: "AMSTAR 2 is a 16-item checklist for judging how carefully a systematic review or meta-analysis was done. It asks, for example, whether the review was registered in advance, whether the search was thorough, whether two people selected the studies and extracted the data, and whether the risk of bias and publication bias were considered. It rates how a review was conducted, not whether the treatment it studied works."
+
+- term: androgenetic_alopecia
+  title: Male Pattern Baldness
+  name: "Male Pattern Baldness (Androgenetic Alopecia)"
+  def: "Male pattern baldness, or androgenetic alopecia, is the common, gradual thinning of hair at the temples and crown. It runs in families and depends on androgen hormones, especially DHT, which in susceptible scalp follicles makes them shrink and produce finer, shorter hairs over time."
+  wiki: Pattern_hair_loss
+
+- term: bayes_factor
+  title: Bayes Factor
+  def: "A Bayes factor compares how well two explanations account for the data, typically 'there is a difference' versus 'there is no difference'. A value of 3 means the data are three times more likely if there is a difference; a value below 1 means the data fit 'no difference' better. Unlike a p-value, it can show evidence for no effect as well as against it."
+  wiki: Bayes_factor
+
+- term: bayesian_statistics
+  title: Bayesian Statistics
+  def: "Bayesian statistics treats an unknown effect as a range of possible values, each with a probability, and updates that range in light of the data. Instead of asking whether a result passes a significance cutoff, a Bayesian analysis reports how probable different sizes of effect are, for example a 95% chance that the true difference lies within a given interval, or a 74% chance that it favors one group."
+  wiki: Bayesian_statistics
+
+- term: beta_alanine
+  title: Beta-Alanine
+  def: "Beta-alanine is an amino acid that muscles use to make carnosine, a compound that helps soak up the acid that builds up during hard exercise. Taken daily for several weeks, it raises the amount of carnosine in muscle. Larger doses can cause a temporary tingling of the skin."
+  wiki: β-Alanine
+
+- term: biarticular_muscle
+  title: Biarticular Muscle
+  def: "A biarticular (two-joint) muscle crosses two joints, so the position of both joints sets how stretched it is. Three of the four hamstring muscles cross both the hip and the knee; bending forward at the hip lengthens them even when the knee position stays the same."
+  wiki: Biarticular_muscle
+
+- term: blood_lactate
+  title: Blood Lactate
+  def: "Lactate is a substance muscles produce when they break down glucose for energy quickly, as in hard, sustained effort. Its concentration in the blood, measured from a drop taken from a fingertip or earlobe, rises with the intensity and amount of work done. Exercise studies use it as a marker of metabolic stress."
+  wiki: Lactic_acid
+
+- term: body_fat_percentage
+  title: Body Fat Percentage
+  def: "Body fat percentage is the share of a person's total body weight that is fat. Unlike body weight or BMI, it separates fat from muscle and other tissue. It is estimated with methods such as DXA scans, bioelectrical impedance or skinfold calipers, each of which has some measurement error."
+  wiki: Body_fat_percentage
+
+- term: bone_mineral_density
+  title: BMD
+  name: "Bone Mineral Density (BMD)"
+  def: "Bone mineral density (BMD) is the amount of bone mineral in a given area of bone, usually measured with a DXA scan at the lower spine and the hip. Low values go with a higher risk of fractures, so it is the standard way to diagnose osteoporosis and the usual outcome of exercise and drug trials for bone. It is a stand-in for bone strength and fracture risk, not a direct measure of either."
+  wiki: Bone_density
+
+- term: cardiac_stress_test
+  title: Exercise Stress Test
+  def: "An exercise stress test, often done on a treadmill, has a person walk or run at increasing speed and slope while their heart rhythm, heart rate and blood pressure are monitored. Doctors use it to look for heart problems that only show under exertion, and how far a person gets is also a measure of their fitness. In a symptom-limited test, people keep going until symptoms such as exhaustion or chest pain make them stop."
+  wiki: Cardiac_stress_test
+
+- term: cardiorespiratory_fitness
+  title: Cardiorespiratory Fitness
+  def: "Cardiorespiratory fitness, often called aerobic fitness, is how well the heart, lungs and blood vessels supply oxygen to working muscles during sustained exercise. It is measured most precisely as the maximum rate at which the body can use oxygen, and is often estimated from how long or how hard someone can go on a treadmill or bike test. It depends partly on regular exercise and partly on genes, age and health."
+  wiki: Cardiorespiratory_fitness
+
+- term: compound_exercise
+  title: Compound Exercise
+  name: "Compound (Multi-Joint) Exercise"
+  def: "A compound or multi-joint exercise moves two or more joints at once and works several muscle groups together, as in the squat, bench press, deadlift or leg press. Training studies often contrast these lifts with isolation exercises, which move a single joint."
+  wiki: Compound_exercise
+
+- term: confounding
+  title: Confounding
+  def: "Confounding happens when a third factor affects both the thing being studied and the outcome, creating or distorting a link between them. Fitter people may also be wealthier or have healthier habits, for example, and those factors could explain part of their longer survival. Observational studies adjust statistically for the confounders they measured, but they can't account for ones they didn't."
+  wiki: Confounding
+
+- term: continuous_glucose_monitoring
+  title: Continuous Glucose Monitoring
+  name: "Continuous Glucose Monitoring (CGM)"
+  def: "Continuous glucose monitoring (CGM) tracks blood sugar around the clock with a small sensor placed just under the skin, usually on the abdomen or arm, which reads the sugar level in the surrounding fluid every few minutes. Unlike a single finger-prick or blood test, it shows how sugar rises and falls through ordinary days, including the highs after meals and the lows overnight."
+  wiki: Continuous_glucose_monitor
+
+- term: countermovement_jump
+  title: Countermovement Jump
+  def: "A countermovement jump is a vertical jump from standing in which the person dips quickly into a partial squat and then jumps straight up as high as they can. It is a common test of lower-body power in sport science, usually scored as jump height in centimeters."
+  wiki: Vertical_jump
+
+- term: creatine
+  title: Creatine
+  def: "Creatine is a compound the body makes from amino acids and also gets from meat and fish. Most of it is stored in muscle, largely as phosphocreatine, which helps muscles regenerate ATP, their immediate energy source, during short, hard efforts. As a supplement it is usually taken as creatine monohydrate, often a few grams a day, sometimes after a short higher-dose loading phase."
+  wiki: Creatine
+
+- term: credible_interval
+  title: Credible Interval
+  def: "A credible interval is the Bayesian counterpart of a confidence interval: the range in which, given the data and the model, an effect has a stated probability (usually 95%) of lying. An interval that sits entirely above zero means the analysis is at least 95% sure the effect is positive; one that crosses zero means it can't rule out no effect, or an effect in the other direction."
+  wiki: Credible_interval
+
+- term: cross_education
+  title: Cross-Education
+  def: "Cross-education is the gain in strength seen in an untrained limb when only the opposite limb is trained, thought to come mainly from adaptations in the nervous system. It matters for studies that train one arm or leg one way and the other limb another way, because some of each limb's strength gain may come from the other limb's training."
+  wiki: Cross_education
+
+- term: crossover_study
+  title: Crossover Study
+  def: "In a crossover study, every participant tries each condition being compared, for example a caffeine capsule on one day and an identical-looking placebo on another, usually in a random order. Each person acts as their own comparison, so fewer participants are needed than in a trial with separate groups. It suits treatments with short-lived effects, such as a single dose taken before a test."
+  wiki: Crossover_study
+
+- term: dietary_nitrate
+  title: Dietary Nitrate
+  def: "Nitrate is a compound found in large amounts in leafy green and root vegetables such as spinach, rocket and beetroot; concentrated beetroot juice is a common supplement form. The body converts some of it to nitrite and then to nitric oxide, a molecule involved in regulating blood flow and muscle function."
+  wiki: Nitrate
+
+- term: dihydrotestosterone
+  title: DHT
+  name: "Dihydrotestosterone (DHT)"
+  def: "Dihydrotestosterone (DHT) is a hormone the body makes from testosterone, using an enzyme called 5-alpha reductase. It binds the body's androgen receptors more strongly than testosterone does, and it is the hormone most closely tied to male pattern baldness, which is why drugs that block its production are used to treat hair loss."
+  wiki: Dihydrotestosterone
+
+- term: doms
+  title: DOMS
+  name: "Delayed-Onset Muscle Soreness (DOMS)"
+  def: "Delayed-onset muscle soreness is the aching and stiffness felt a day or two after hard or unaccustomed exercise, especially exercise in which muscles lengthen under load, such as running downhill or lowering a heavy weight. It fades on its own within days."
+  wiki: Delayed_onset_muscle_soreness
+
+- term: dose_response
+  title: Dose–Response Relationship
+  def: "A dose–response relationship describes how an outcome changes as the amount of something, such as a drug or weekly exercise, goes up. It may be a straight line, level off after a point, or even reverse at high amounts. In observational studies, a consistent dose–response pattern strengthens the case for a real link but still doesn't prove cause and effect."
+  wiki: Dose–response_relationship
+
+- term: drop_set
+  title: Drop Set
+  def: "A drop set is a resistance-training technique in which a set is taken to failure, the weight is then reduced, and the lifter carries straight on with more repetitions, sometimes several times in a row. It packs a lot of hard work into a short time, with little rest between the drops."
+  wiki: Drop_set
+
+- term: dxa
+  title: DXA
+  name: "Dual-Energy X-Ray Absorptiometry (DXA)"
+  def: "Dual-energy X-ray absorptiometry (DXA) is a low-dose X-ray scan that splits the body into fat, lean tissue and bone. It is widely used in exercise studies to estimate changes in lean mass and fat mass, though it can't tell muscle from other lean tissue such as water and organs."
+  wiki: Dual-energy_X-ray_absorptiometry
+
+- term: eccentric_contraction
+  title: Eccentric Contraction
+  def: "An eccentric contraction is one in which a muscle lengthens while producing force, as when lowering a weight slowly or braking on a downhill run. Unaccustomed eccentric exercise is the classic way to cause temporary muscle damage, with soreness, swelling and a loss of strength over the following days."
+  wiki: Eccentric_contraction
+
+- term: effect_size
+  title: Effect Size
+  def: "An effect size expresses how big a difference between groups is, rather than just whether it is statistically significant. A common one, Cohen's d, is the difference in averages divided by the spread of scores, so it can be compared across measures; by convention about 0.2 is small, 0.5 moderate and 0.8 large."
+  wiki: Effect_size
+
+- term: electromyography
+  title: EMG
+  name: "Electromyography (EMG)"
+  def: "Electromyography (EMG) records the electrical activity of muscles, usually through electrodes on the skin over the muscle. Strength studies use it as a rough guide to how strongly the nervous system is driving a muscle during an effort. How best to measure changes in EMG over weeks of training is debated, so such changes are read with caution."
+  wiki: Electromyography
+
+- term: ergogenic_aid
+  title: Ergogenic Aid
+  def: "An ergogenic aid is anything taken or used to improve physical performance, such as a supplement, a drink or a piece of equipment. A substance is called ergogenic when it measurably improves performance in a test, compared with a placebo or no treatment."
+  wiki: Ergogenic_aid
+
+- term: glomerular_filtration_rate
+  title: eGFR
+  name: "Estimated Glomerular Filtration Rate (eGFR)"
+  def: "The glomerular filtration rate is how much blood the kidneys filter each minute, the main measure of kidney function. It is usually estimated (eGFR) from the level of creatinine, a waste product of muscle, in the blood. Trials of creatine supplements often report eGFR and creatinine as checks on kidney safety."
+  wiki: Glomerular_filtration_rate
+
+- term: glucose_tolerance_test
+  title: Glucose Tolerance Test
+  def: "A glucose tolerance test measures how quickly the body clears a dose of sugar from the blood. In the common oral version, a person drinks a glucose solution; in the intravenous version (IVGTT), glucose is injected into a vein. Blood samples taken over the following minutes or hours show how blood sugar and insulin respond."
+  wiki: Glucose_tolerance_test
+
+- term: gluteus_maximus
+  title: Gluteus Maximus
+  def: "The gluteus maximus is the largest muscle of the buttock and one of the largest muscles in the body. Its main job is extending the hip, driving the thigh backward as in standing up from a squat, climbing stairs or sprinting."
+  wiki: Gluteus_maximus
+
+- term: grade
+  title: GRADE
+  name: "GRADE (Grading of Recommendations Assessment, Development and Evaluation)"
+  def: "GRADE is a widely used system for rating how much confidence to place in a body of evidence, from high to moderate, low or very low. Reviewers start from the study design and mark the evidence down for problems such as risk of bias, inconsistent results, imprecision or signs of publication bias, or up for features such as large effects."
+  wiki: GRADE_approach
+
+- term: hair_growth_cycle
+  title: Hair Growth Cycle
+  def: "Each hair follicle cycles between a long growing phase (anagen), a short transition, and a resting phase (telogen) after which the hair is shed and a new one starts. On a healthy scalp most hairs are in the growing phase at any time; a shift toward more resting hairs, or toward fine 'vellus' hairs in place of thick 'terminal' ones, is a sign of thinning."
+  wiki: Hair_follicle
+
+- term: hamstrings
+  title: Hamstrings
+  def: "The hamstrings are the group of muscles at the back of the thigh that bend the knee and extend the hip. There are four: the biceps femoris long head, semitendinosus and semimembranosus, which cross both the hip and the knee, and the biceps femoris short head, which crosses only the knee."
+  wiki: Hamstring
+
+- term: hazard_ratio
+  title: Hazard Ratio
+  def: "A hazard ratio compares how often an event, such as death, happens over time in one group with how often it happens in another. A hazard ratio of 1 means the same rate, 2 means twice the rate and 0.5 means half. In observational studies it is usually adjusted for other differences between the groups, but it still shows an association, not cause and effect."
+  wiki: Hazard_ratio
+
+- term: hba1c
+  title: HbA1c
+  name: "HbA1c (Glycated Hemoglobin)"
+  def: "HbA1c is the share of hemoglobin, the oxygen-carrying protein in red blood cells, that has sugar attached to it, reported as a percentage. Because red blood cells live for a few months, it reflects average blood sugar over roughly the previous two to three months rather than at a single moment. It is used to diagnose diabetes and to track how well blood sugar is being controlled; in diabetes, lower values mean better control."
+  wiki: Glycated_hemoglobin
+
+- term: heterogeneity
+  title: Heterogeneity
+  def: "In a meta-analysis, heterogeneity is how much the results of the included studies differ from one another beyond what chance alone would produce. It is often reported as I², the share of the variation between studies that reflects real differences, with 25%, 50% and 75% taken as low, moderate and high. High heterogeneity means a single pooled number hides a wide spread of results."
+  wiki: Study_heterogeneity
+
+- term: hiit
+  title: HIIT
+  name: "High-Intensity Interval Training (HIIT)"
+  def: "High-intensity interval training (HIIT, also written HIT) alternates short bouts of hard exercise with periods of rest or easy exercise. Protocols range from several minutes at a hard but sustainable pace to all-out sprints of 30 seconds or less separated by long recoveries. 'Low-volume' versions involve only a few minutes of hard work per session."
+  wiki: High-intensity_interval_training
+
+- term: hmb
+  title: HMB
+  name: "Beta-Hydroxy Beta-Methylbutyrate (HMB)"
+  def: "HMB is a compound the body makes in small amounts from leucine, one of the amino acids in protein. It is sold as a supplement claimed to slow muscle breakdown and help build muscle and strength."
+  wiki: β-Hydroxy_β-methylbutyric_acid
+
+- term: hypertrophy
+  title: Hypertrophy
+  name: "Muscle Hypertrophy"
+  def: "Muscle hypertrophy is the growth of a muscle through an increase in the size of its fibers. Resistance training is the main way to bring it about. Studies usually track it with stand-in measures such as muscle thickness on ultrasound, cross-sectional area on MRI, or lean mass from body scans."
+  wiki: Muscle_hypertrophy
+
+- term: hypoxia
+  title: Hypoxia
+  def: "Hypoxia means the body or a tissue is getting less oxygen than it normally would. In exercise research it usually refers to breathing air with less oxygen than at sea level, either at real altitude or in a lab where the oxygen in the inhaled air is lowered to simulate it. Exercise feels harder and performance usually drops in hypoxia."
+  wiki: Hypoxia_(medicine)
+
+- term: incidence_rate_ratio
+  title: Incidence Rate Ratio
+  def: "An incidence rate ratio compares how often events such as falls happen in one group with how often they happen in another, allowing for how long each person was followed. A ratio of 1 means the same rate; 0.69 means the first group had 31% fewer events per unit of time. It is often abbreviated IRR."
+  wiki: Incidence_rate_ratio
+
+- term: insulin_sensitivity
+  title: Insulin Sensitivity
+  def: "Insulin sensitivity is how strongly the body responds to insulin, the hormone that moves sugar from the blood into muscle and other tissues. With good insulin sensitivity, a little insulin clears blood sugar quickly; when it falls (insulin resistance), more insulin is needed, a step on the way to type 2 diabetes. It is often measured with tests that track blood sugar and insulin after a dose of glucose."
+  wiki: Insulin_resistance
+
+- term: isokinetic_exercise
+  title: Isokinetic Strength Test
+  def: "An isokinetic strength test uses a machine called a dynamometer that lets a limb move only at a fixed speed, however hard the person pushes. The machine records the turning force, or torque, at the joint, and the highest value (peak torque) is taken as a measure of strength. It is common in laboratories because it is precise and repeatable, though it differs from lifting a free weight."
+  wiki: Isokinetic_exercise
+
+- term: isolation_exercise
+  title: Isolation Exercise
+  name: "Isolation (Single-Joint) Exercise"
+  def: "An isolation or single-joint exercise moves only one joint and mainly works one muscle group, as in the biceps curl, knee extension or leg curl. Isolation lifts are usually lighter and simpler to learn than compound exercises such as the squat."
+  wiki: Isolation_exercise
+
+- term: isometric_contraction
+  title: Isometric Contraction
+  def: "An isometric contraction is one in which a muscle produces force without the joint moving, as when pushing against a fixed bar or holding a weight still. Strength studies test it by having people push or pull as hard as they can against an immovable sensor at a set joint angle, recording the peak force or torque. By contrast, a dynamic contraction moves a load through a range of motion, as in a squat or a curl."
+  wiki: Isometric_exercise
+
+- term: jadad_scale
+  title: Jadad Scale
+  def: "The Jadad scale is a short checklist for rating the quality of a randomized trial, scored from 0 to 5. It awards points for describing the trial as randomized and double-blind, for using appropriate methods for each, and for accounting for dropouts. It is quick to apply but covers fewer sources of bias than fuller risk-of-bias tools."
+  wiki: Jadad_scale
+
+- term: lean_mass
+  title: Lean Mass
+  name: "Lean Mass (Fat-Free Mass)"
+  def: "Lean mass, or fat-free mass, is everything in the body except fat: muscle, but also organs, water, connective tissue and, in some definitions, bone. Body scans such as DXA estimate it, and studies use it as a stand-in for muscle mass, though it can also shift with water and food in the gut."
+  wiki: Lean_body_mass
+
+- term: meta_regression
+  title: Meta-Regression
+  def: "A meta-regression tests whether features of the studies in a meta-analysis, such as participants' age, sex or training experience, or how long the program ran, explain why their results differ. Because it compares studies rather than people, its findings are observational and can be misleading when there are few studies."
+  wiki: Meta-regression
+
+- term: metabolic_equivalent
+  title: METs
+  name: "Metabolic Equivalent (MET)"
+  def: "A metabolic equivalent (MET) expresses how hard an activity is as a multiple of the energy a person uses sitting at rest, conventionally set at 3.5 milliliters of oxygen per kilogram of body weight per minute. Walking briskly is roughly 3 to 4 METs and running is often 8 or more. Exercise tests often report fitness as the peak METs a person reached, estimated from the treadmill's speed and slope."
+  wiki: Metabolic_equivalent_of_task
+
+- term: mict
+  title: MICT
+  name: "Moderate-Intensity Continuous Training (MICT)"
+  def: "Moderate-intensity continuous training (MICT) is traditional steady cardio: walking, jogging, cycling or similar exercise held at a steady, moderate effort for a set time, usually 20 to 60 minutes. It is the usual comparison in studies of interval training."
+  wiki: Continuous_training
+
+- term: mitochondria
+  title: Mitochondria
+  def: "Mitochondria are the structures inside cells that use oxygen to turn fuel from food into usable energy. Muscles with more mitochondria can produce more energy aerobically, and endurance training increases their number. Researchers often estimate how many a muscle has from the activity of marker enzymes, such as citrate synthase, in a small biopsy sample."
+  wiki: Mitochondrion
+
+- term: moment_arm
+  title: Moment Arm
+  def: "A moment arm is the lever length through which a force turns a joint: the shortest distance from the joint's center of rotation to the line along which a muscle's tendon pulls. For the same muscle force, a longer moment arm produces more turning force (torque) at the joint."
+  wiki: Moment_arm
+
+- term: motor_unit
+  title: Motor Unit
+  def: "A motor unit is a single nerve cell in the spinal cord together with all the muscle fibers it controls. Muscles produce more force by calling on more motor units, usually starting with small, low-force units and adding larger, more forceful ones as the effort rises (Henneman's size principle). Whether a set has to reach failure to call on the largest units is one of the arguments in the training-to-failure debate."
+  wiki: Motor_unit
+
+- term: mri
+  title: MRI
+  name: "Magnetic Resonance Imaging (MRI)"
+  def: "Magnetic resonance imaging (MRI) uses a strong magnetic field and radio waves to make detailed pictures of the inside of the body, without radiation. In exercise studies it is used to measure the size of individual muscles, slice by slice, which makes it one of the most accurate ways to track muscle growth."
+  wiki: Magnetic_resonance_imaging
+
+- term: muscle_biopsy
+  title: Muscle Biopsy
+  def: "A muscle biopsy removes a small piece of muscle, usually from the thigh, through a hollow needle under local anesthetic. In training studies, slices of the sample are stained and examined under a microscope to measure the size and type of individual muscle fibers. Because it samples one small spot in one muscle, it may not reflect the whole muscle or the rest of the body."
+  wiki: Muscle_biopsy
+
+- term: muscle_fascicle
+  title: Fascicle
+  name: "Muscle Fascicle"
+  def: "A muscle fascicle is a bundle of muscle fibers wrapped in connective tissue. Fascicles are visible on ultrasound images, so researchers measure their length as a stand-in for the length of the fibers inside them."
+  wiki: Muscle_fascicle
+
+- term: muscle_fiber_type
+  title: Muscle Fiber Types
+  def: "Skeletal muscle is made of fibers of different types. Type I (slow-twitch) fibers contract slowly and resist fatigue; type II (fast-twitch) fibers, subdivided into types IIA and IIX, contract faster and more forcefully but tire sooner. Studies often measure the cross-sectional area of each type separately to see which fibers grew with training."
+  wiki: Skeletal_muscle
+
+- term: muscle_thickness
+  title: Muscle Thickness
+  def: "Muscle thickness is the depth of a muscle measured on an ultrasound image, from the boundary with the fat under the skin to the bone. It is a quick, inexpensive stand-in for muscle size, taken at one spot on the muscle, and it tracks changes in cross-sectional area measured by MRI fairly closely."
+  wiki: Medical_ultrasound
+
+- term: narrative_review
+  title: Narrative Review
+  def: "A narrative review is a summary of research on a topic in which the authors choose and discuss the studies they judge most relevant and draw their own conclusions. Unlike a systematic review, it doesn't set out a search method or rules for which studies to include, so it is more open to the authors' own selection and interpretation."
+  wiki: Literature_review
+
+- term: network_meta_analysis
+  title: Network Meta-Analysis
+  def: "A network meta-analysis compares three or more treatments at once, even when some pairs were never tested against each other directly. It combines direct comparisons (trials of A vs B) with indirect ones (A vs C and B vs C) into a single network. Its results depend on the different sets of trials being similar enough to link fairly."
+  wiki: Network_meta-analysis
+
+- term: one_rep_max
+  title: 1RM
+  name: "One-Repetition Maximum (1RM)"
+  def: "The one-repetition maximum (1RM) is the heaviest weight a person can lift once, with proper form, in a given exercise such as the squat or bench press. It is the standard test of maximal strength in training studies. Because it is a skill as well as a measure of muscle, practicing the tested lift tends to raise it."
+  wiki: One-repetition_maximum
+
+- term: osteoporosis
+  title: Osteoporosis
+  def: "Osteoporosis is a condition in which bones lose mass and become thinner and weaker, so they break more easily, often at the hip, spine or wrist. It is most common in older people, especially women after menopause. A milder loss of bone density, not yet low enough to count as osteoporosis, is called osteopenia."
+  wiki: Osteoporosis
+
+- term: pedro_scale
+  title: PEDro Scale
+  def: "The PEDro scale is a checklist for rating the quality of clinical trials, developed by the Physiotherapy Evidence Database. Ten of its items are scored, giving a total from 0 to 10, with points for features such as random and concealed allocation, blinding, low dropout, an intention-to-treat analysis and clear reporting of results. Higher scores mean a trial has more of the features that protect against bias."
+  wiki: Physiotherapy_Evidence_Database
+
+- term: pennation_angle
+  title: Pennation Angle
+  def: "The pennation angle is the angle at which a muscle's fibers run relative to the line of its tendon. A steeper angle lets more fibers attach along the tendon, packing in more contractile material, but less of each fiber's pull is transmitted along the tendon. It is usually measured on ultrasound images."
+  wiki: Pennate_muscle
+
+- term: phosphocreatine
+  title: Phosphocreatine
+  def: "Phosphocreatine is creatine bound to a phosphate group, stored mainly in muscle. During short, intense efforts it hands its phosphate to rebuild ATP, the muscle's immediate energy source, so it acts as a fast energy buffer. Creatine supplements can raise the amount of creatine and phosphocreatine stored in muscle."
+  wiki: Phosphocreatine
+
+- term: physiological_cross_sectional_area
+  title: Physiological Cross-Sectional Area
+  def: "Physiological cross-sectional area is the area of a muscle measured across its fibers rather than straight across the limb, usually estimated as muscle volume divided by fiber (or fascicle) length. It reflects how much contractile material is arranged side by side, so it is considered a better guide to a muscle's force capacity than its simple cross-section."
+  wiki: Physiological_cross-sectional_area
+
+- term: prediction_interval
+  title: Prediction Interval
+  def: "In a meta-analysis, a prediction interval is the range in which the effect of a new, similar study would be expected to fall. It is wider than the confidence interval around the pooled average, because it also allows for real differences between studies. A prediction interval that crosses zero means some future studies could find no effect, or the opposite effect."
+  wiki: Prediction_interval
+
+- term: probiotic
+  title: Probiotic
+  def: "Probiotics are live microorganisms, usually bacteria, taken by mouth to add to the beneficial microbes in the gut. Different strains are thought to have different effects, so the evidence for each product and each claimed benefit has to be judged separately."
+  wiki: Probiotic
+
+- term: quadriceps
+  title: Quadriceps
+  def: "The quadriceps are the group of four muscles on the front of the thigh: the vastus lateralis, vastus medialis, vastus intermedius and rectus femoris. Together they straighten the knee, and they do much of the work in squats, lunges, cycling and climbing stairs."
+  wiki: Quadriceps_femoris_muscle
+
+- term: rating_of_perceived_exertion
+  title: Rating of Perceived Exertion
+  name: "Rating of Perceived Exertion (Borg Scale)"
+  def: "A rating of perceived exertion is a person's own score for how hard they are working during exercise. The best-known version, the Borg scale, runs from 6 (no exertion at all) to 20 (maximal exertion), and is often used alongside heart rate to prescribe or check exercise intensity. Because it is self-rated, it reflects how hard the effort feels rather than a direct physiological measurement."
+  wiki: Rating_of_perceived_exertion
+
+- term: rectus_femoris
+  title: Rectus Femoris
+  def: "The rectus femoris is the one quadriceps muscle that crosses both the hip and the knee, running down the middle of the front of the thigh. It straightens the knee and also helps lift the thigh at the hip (hip flexion). It is the quadriceps muscle most often strained in sport."
+  wiki: Rectus_femoris_muscle
+
+- term: relative_risk
+  title: Relative Risk
+  def: "A relative risk (RR) compares how likely an outcome, such as death or a disease, is in one group with how likely it is in another. An RR of 1 means the same risk, 0.85 means a 15% lower risk and 1.20 a 20% higher one. It says nothing about how common the outcome is to begin with, so a large relative change can be a small absolute one."
+  wiki: Relative_risk
+
+- term: repetition_maximum
+  title: RM
+  name: "Repetition Maximum (RM)"
+  def: "A repetition maximum (RM) describes a load by how many times it can be lifted: a 10RM load is the heaviest weight a person can lift 10 times in a row with proper form before failing. Training programs often prescribe loads this way, for example a 6–15RM range, so that the weight suits each person's strength."
+  wiki: One-repetition_maximum
+
+- term: resistance_training
+  title: Resistance Training
+  def: "Resistance training is exercise in which muscles work against a load, such as free weights, machines, elastic bands or body weight, to build strength and muscle. A program is usually described by its exercises, sets, repetitions, load and how many sessions a week it uses. It is also called strength training or weight training."
+  wiki: Strength_training
+
+- term: reverse_causation
+  title: Reverse Causation
+  def: "Reverse causation is when the link between two things runs the opposite way from the one being studied. If people who are already ill walk less and also die sooner, low step counts could be a sign of poor health rather than its cause. Studies try to limit it by, for example, leaving out deaths in the first years of follow-up."
+  wiki: Reverse_causation
+
+- term: risk_of_bias
+  title: Risk of Bias
+  def: "In a systematic review, a risk-of-bias assessment rates how far each study's design and conduct could have skewed its result, for example through how participants were randomized, missing data, or outcome assessors who knew who got which treatment. The Cochrane tool for randomized trials rates each study as low risk, some concerns or high risk. It rates the trustworthiness of a study's methods, not whether its result is right."
+
+- term: sarcomere
+  title: Sarcomere
+  def: "A sarcomere is the basic contractile unit of a muscle fiber, a tiny segment in which protein filaments slide past each other to shorten the fiber. Sarcomeres are lined up end to end along each fiber and packed side by side across it, so adding them side by side makes a muscle thicker, while adding them end to end makes its fibers longer."
+  wiki: Sarcomere
+
+- term: sarcopenia
+  title: Sarcopenia
+  def: "Sarcopenia is the loss of muscle mass and muscle function that comes with aging. Definitions differ: some require low muscle mass plus low strength or physical performance, others low muscle mass plus slow walking speed. It is linked to frailty, falls and loss of independence."
+  wiki: Sarcopenia
+
+- term: sensitivity_analysis
+  title: Sensitivity Analysis
+  def: "A sensitivity analysis reruns an analysis with something changed, such as leaving out one study at a time or using a different assumption, to see whether the result holds. If removing a single study makes a finding appear or disappear, the finding is fragile."
+  wiki: Sensitivity_analysis
+
+- term: shear_wave_elastography
+  title: Shear-Wave Elastography
+  def: "Shear-wave elastography is an ultrasound technique that measures how stiff a tissue is. The scanner sends a focused pulse into the tissue and tracks how fast the resulting sideways (shear) waves travel through it: they move faster through stiffer tissue. In exercise studies it is used to gauge muscle stiffness, which can rise when a muscle has been damaged by hard exercise."
+  wiki: Elastography
+
+- term: smith_machine
+  title: Smith Machine
+  def: "A Smith machine is a barbell fixed inside a steel frame so that it can only slide straight up and down on rails. It lets people do squats, bench presses and similar lifts without having to balance the bar, which is why studies usually class it as a machine rather than a free weight."
+  wiki: Smith_machine
+
+- term: sodium_bicarbonate
+  title: Sodium Bicarbonate
+  def: "Sodium bicarbonate is baking soda. Taken in large doses before hard exercise, it raises the blood's capacity to neutralize acid (its buffering capacity), which may help muscles keep working during intense efforts lasting from about a minute to several minutes. Stomach and gut upset are a well-known drawback at these doses."
+  wiki: Sodium_bicarbonate
+
+- term: specific_tension
+  title: Specific Tension
+  def: "Specific tension is the force a muscle produces for its size, usually expressed as force per square centimeter of cross-sectional area. If strength rises more than muscle size does, specific tension has gone up, which can reflect better activation by the nervous system or changes inside the muscle itself."
+
+- term: sprint_interval_training
+  title: SIT
+  name: "Sprint Interval Training (SIT)"
+  def: "Sprint interval training (SIT) is the hardest form of interval training: repeated all-out sprints, usually lasting 30 seconds or less, separated by recovery periods. The sprints are 'supramaximal', meaning harder than the pace that would use a person's maximal oxygen uptake. Sessions involve only a few minutes of actual sprinting."
+  wiki: High-intensity_interval_training
+
+- term: standard_error
+  title: Standard Error
+  name: "Standard Error of the Mean (SEM)"
+  def: "The standard error of the mean (SEM) describes how precisely a study has estimated an average, not how much individuals vary. It shrinks as the sample grows, so it is always smaller than the standard deviation, which describes the spread between people. A mean plus or minus about two standard errors gives a rough 95% confidence interval."
+  wiki: Standard_error
+
+- term: standardized_mean_difference
+  title: Standardized Mean Difference
+  name: "Standardized Mean Difference (SMD)"
+  def: "A standardized mean difference (SMD) expresses the difference between two groups in units of standard deviation, so that studies using different measures (kilograms lifted, centimeters of muscle thickness) can be combined. By the common rule of thumb, about 0.2 is a small difference, 0.5 a medium one and 0.8 a large one. Cohen's d and Hedges' g are types of SMD."
+  wiki: Effect_size
+
+- term: statistical_power
+  title: Statistical Power
+  def: "Statistical power is the chance that a study will detect an effect of a given size if it really exists. Small studies have low power, so they can easily miss real but modest differences; a non-significant result from an underpowered study is weak evidence that there is no difference."
+  wiki: Power_of_a_test
+
+- term: superset
+  title: Superset
+  def: "A superset is two or more exercises performed back to back with little or no rest between them, often pairing opposing muscle groups such as a bench press with a row. Because one muscle group works while the other recovers, the same number of sets can fit into less time."
+  wiki: Strength_training
+
+- term: testosterone
+  title: Testosterone
+  def: "Testosterone is the main male sex hormone, produced mostly by the testes in men and in much smaller amounts in women. It helps build and maintain muscle, which is why short-lived rises in blood testosterone after a workout were once thought to drive muscle growth. Blood tests can measure total testosterone and the small free fraction not bound to proteins."
+  wiki: Testosterone
+
+- term: training_frequency
+  title: Training Frequency
+  def: "Training frequency is how often someone does resistance training in a week, usually counted as the number of sessions that work a given muscle group or exercise. Studies comparing frequencies may hold the total weekly work constant, spreading the same sets over more or fewer days, or let it rise with each extra session, which makes it hard to tell whether frequency or the added work made the difference."
+  wiki: Strength_training
+
+- term: training_to_failure
+  title: Training to Failure
+  def: "Training to failure means continuing a set until another repetition can't be completed with proper form (often called momentary or concentric failure). Studies use it to make sure every set is a hard effort, so that groups differ only in the variable being tested."
+  wiki: Strength_training
+
+- term: training_volume
+  title: Training Volume
+  def: "Training volume is how much resistance training someone does, most often counted as the number of hard sets per muscle group per week, though some studies use sets times repetitions or sets times repetitions times load. Volume is one of the main settings in a training program, alongside load, effort and frequency."
+  wiki: Strength_training
+
+- term: type_2_diabetes
+  title: Type 2 Diabetes
+  def: "Type 2 diabetes is a long-term condition in which the body doesn't respond properly to insulin, the hormone that moves sugar from the blood into cells, and doesn't make enough to compensate, so blood sugar stays too high. It is the most common form of diabetes. It is managed with lifestyle changes such as diet and physical activity, often alongside medication."
+  wiki: Type_2_diabetes
+
+- term: umbrella_review
+  title: Umbrella Review
+  name: "Umbrella Review (Overview of Reviews)"
+  def: "An umbrella review, or overview of reviews, gathers existing systematic reviews and meta-analyses rather than individual studies, to map the evidence across several outcomes or questions at once. It usually rates the quality of each review and checks that the same studies aren't counted twice. It is only as good as the reviews and studies underneath it."
+  wiki: Umbrella_review
+
+- term: velocity_loss
+  title: Velocity Loss
+  def: "Velocity loss is how much the speed of a lift drops over a set as the muscles tire, measured with a device that tracks the speed of the bar or weight. Some training programs end each set once speed has fallen by a chosen percentage from the fastest repetition, such as 20% or 40%. A larger velocity loss generally means more repetitions and a set that ends closer to failure, though how close varies from person to person."
+
+- term: visceral_fat
+  title: Visceral Fat
+  def: "Visceral fat is fat stored deep inside the abdomen, around the internal organs, as opposed to subcutaneous fat just under the skin. Large amounts of it are linked to a higher risk of heart disease and type 2 diabetes. It is usually measured with CT, MRI or DXA scans."
+  wiki: Adipose_tissue
+
+- term: vo2max
+  title: VO2max
+  name: "Maximal Oxygen Uptake (VO2max)"
+  def: "VO2max is the most oxygen a person's body can take up and use per minute during all-out exercise, usually expressed per kilogram of body weight (mL·kg⁻¹·min⁻¹). It is measured in a lab with a mask that analyzes breathing during a test that gets harder until the person can't continue. It is the standard measure of aerobic fitness, though it is only one of several factors that decide endurance performance."
+  wiki: VO2_max
+
+- term: wada
+  title: WADA
+  name: "World Anti-Doping Agency (WADA)"
+  def: "The World Anti-Doping Agency writes the World Anti-Doping Code that governs drug testing in most international sport, including the Prohibited List of banned substances and methods. Under the code's rule of strict liability, athletes are responsible for any banned substance found in their samples, whether or not they took it knowingly."
+  wiki: World_Anti-Doping_Agency
+
+- term: wingate_test
+  title: Wingate Test
+  def: "The Wingate test is a 30-second all-out sprint on a stationary bike against a fixed resistance set from the person's body weight. It measures peak power (the highest output, usually in the first few seconds) and mean power over the 30 seconds. Many sprint interval programs consist of repeated Wingate-style efforts."
+  wiki: Wingate_test
+
+- term: yo_yo_test
+  title: Yo-Yo Test
+  name: "Yo-Yo Intermittent Recovery Test"
+  def: "The Yo-Yo intermittent recovery test is a running test common in team sports. Runners shuttle back and forth over 20 meters at speeds set by audio beeps that get steadily faster, with a short recovery jog after each shuttle, until they can no longer keep up. The score is the total distance covered, a measure of the ability to repeat hard running efforts."
