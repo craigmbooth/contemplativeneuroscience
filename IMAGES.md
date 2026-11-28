@@ -130,13 +130,13 @@ contemplative atmosphere
 
 ## Training Evidence
 
-*Draft direction, from five reference covers the site owner liked (cover art in the Waking Up meditation app). The style is mid-century modern abstraction. Describe it in prompts with the words below; never use another product's covers as style references or recreate a specific cover. The placeholder art in `sites/training/public/assets/images/` is still to be replaced.*
+*Draft direction, from five reference covers the site owner liked (cover art in the Waking Up meditation app). The style is mid-century modern abstraction. Describe it in prompts with the words below; never use another product's covers as style references or recreate a specific cover. Supplements and Creatine have their final images (prompts below); the other theme images, the banner and the logo are still placeholders in `sites/training/public/assets/images/`.*
 
 ### What the References Have in Common
 
 **A 1960s abstract print.** Each cover looks like a mid-century modern work on paper. It might be a screen print, a hard-edge painting, a cut-paper collage or a Swiss-style poster. It's flat, graphic and handmade, not painterly like the sister site's oils, and never glossy or digital.
 
-**One bold geometric motif, centred.** Each cover is built from simple shapes: discs, rings, arcs, quarter-circles, half-moons, triangles, spirals and parallel bands. Usually one large form (a sun-like disc, a set of concentric rings, a spiral of quarter-circles, a triangle under a blob) sits in the middle with generous margins. The composition is often symmetric or split in two, for example light above and dark below, or a flat half and an engraved half.
+**One bold geometric motif, centred.** Each cover is built from simple shapes: discs, rings, arcs, quarter-circles, half-moons, triangles, spirals and parallel bands. Usually one large form (a sun-like disc, a set of concentric rings, a spiral of quarter-circles, a triangle under a blob) sits in the middle with open space around it. The composition is often symmetric or split in two, for example light above and dark below, or a flat half and an engraved half.
 
 **The human figure reduced to geometry.** A head in profile repeated in staggered layers like a motion echo, a bust broken into segments, a rounded blob with a circle for a head. People appear, but only as shapes and silhouettes, never faces with features.
 
@@ -157,7 +157,9 @@ Keep the references' warm print palette, and let the site's sky blue (#0ea5e9, w
 
 ### Subjects: Exercise as Geometry
 
-Abstract the sport into the shapes the references already use. Combine one flat geometric motif with at most one vintage collage element:
+Abstract the sport into the shapes the references already use. Combine one flat geometric motif with at most one vintage collage element.
+
+Keep the collage element free of notation: engravings of objects, concentric rings, ruled guide lines and contour lines work; molecule diagrams, chemical structures and labelled technical drawings don't, because Midjourney fills them with chemical symbols and lettering. For supplements especially, suggest the substance with shapes (dots, crystals, a scoop), not chemistry.
 
 Themes are grouped: three parents (Strength, Cardio, Supplements), each with sub-themes (`site.themeGroups` in `sites/training/site.ts`). A sub-theme's image should look related to its parent's, for example sharing the parent's leading ink.
 
@@ -167,16 +169,16 @@ Themes are grouped: three parents (Strength, Cardio, Supplements), each with sub
 | Building Muscle (`muscle`), under Strength | Bundles of parallel bands curving into a half-moon, like muscle fibres; stacked arcs growing in size | An old anatomical engraving of a muscle, cropped into a circle |
 | Cardio (`cardio`), parent | Running-track lanes as concentric arcs in coloured bands, under a sun disc; a profile repeated in staggered layers, like a motion echo | A Victorian chronophotography sequence of a runner; a faint heart-rate trace in fine ruled line |
 | Interval Training (`intervals`), under Cardio | Alternating tall and short bars or blocks in a rhythm, like a work-and-rest pattern; a sun disc cut into segments | A stopwatch dial engraving; a fine ruled chart of alternating peaks |
-| Supplements (`supplements`), parent | A capsule split into two colours, a scoop's circle, or small discs arranged like a molecule | A hexagonal molecular diagram in technical line work |
-| Creatine (`creatine`), under Supplements | A cluster of crystal-like facets or small squares stacked into a pyramid, beside a disc | A crystal lattice or molecular structure drawing in fine line |
+| Supplements (`supplements`), parent | **Made:** a scoop seen from above as a large mustard disc holding a heap of sky blue and vermilion dots, with a navy handle. Leading ink: mustard | Concentric measuring rings and ruled guide lines, like an old engineering blueprint |
+| Creatine (`creatine`), under Supplements | **Made:** a stepped pyramid of mustard and ochre blocks, shading to navy on one side, under a large sky blue disc | A 19th-century mineralogy engraving of a single quartz crystal |
 
 ### Avoid
 
-Recreating or closely imitating any existing cover or artist; photographs or realistic renders of athletes or gyms; faces with features; glossy 3D, neon or gradients that glow; clip-art icons (dumbbell emoji style); more than one focal motif; busy backgrounds; text, letters, numbers or watermarks; drop shadows.
+Recreating or closely imitating any existing cover or artist; photographs or realistic renders of athletes or gyms; faces with features; glossy 3D, neon or gradients that glow; clip-art icons (dumbbell emoji style); more than one focal motif; busy backgrounds; text, letters, numbers or watermarks; chemical symbols, formulas or molecule diagrams; borders, margins, mats or a visible paper edge (the print runs full-bleed, with the paper filling the image to every edge); drop shadows.
 
 ### Placements
 
-- **Theme images:** square, with the motif inside the central two-thirds (the share card crops the sides). Bold flat shapes read well at 240px, so keep collage detail secondary.
+- **Theme images:** square and full-bleed, with the motif inside the central two-thirds (the share card crops the sides). Bold flat shapes read well at 240px, so keep collage detail secondary.
 - **Banner** (2048×835, behind the white site title): use a deep navy ground (not cream, or the white title disappears), with the shapes along the bottom and edges and the middle left quiet. For example, a row of rising sun-discs and arcs across the lower third.
 - **Logo:** a single geometric mark that works at 36px, for example a barbell end-on as two concentric discs in sky blue and vermilion on cream.
 - **Wide video thumbnails or covers:** use `--ar 16:9`, with the motif centred and the sides left as plain paper so titles can sit beside it.
@@ -186,32 +188,67 @@ Recreating or closely imitating any existing cover or artist; photographs or rea
 Order: **medium and era, motif, collage element, palette, composition, texture**, then the parameters. Name the inks.
 
 ```
-mid-century modern abstract screen print, <one geometric motif standing in for the theme>, collaged with <one vintage
+full-bleed mid-century modern abstract screen print, <one geometric motif standing in for the theme>, collaged with <one vintage
 scientific engraving or technical drawing>, limited palette of <3–4 inks, e.g. vermilion red, mustard yellow and sky
-blue> with deep navy on aged cream paper, bold centered composition with wide margins, flat color, subtle paper grain,
-speckled worn ink, slight print misregistration, 1960s hard-edge painting and Swiss poster design
---ar 1:1 --no photograph, 3d render, glossy, neon, glow, text, letters, numbers, logo, watermark, frame, faces
+blue> with deep navy on aged cream paper that fills the entire frame edge to edge, bold centered motif with open space
+around it, flat color, subtle paper grain, speckled worn ink, slight print misregistration, 1960s hard-edge painting
+and Swiss poster design
+--ar 1:1 --no border, margin, paper edge, mat, frame, vignette, torn edge, photograph, 3d render, glossy, neon, glow,
+text, letters, numbers, chemical symbols, formulas, molecules, labels, logo, watermark, faces
 ```
+
+"Full-bleed" at the start, "fills the entire frame edge to edge", "open space around it" (never "wide margins", which produces a border) and the border words in `--no` keep the paper running to the edge. The prompts here are wrapped for reading; paste each as one line.
 
 Once a few covers exist that you like, use two or three of them as `--sref` style references to keep the set consistent (only images made for this site, never the reference covers). Generate several, and pick the one that reads at 240px and keeps the motif inside the middle two-thirds.
 
 **Example: Strength**
 
 ```
-mid-century modern abstract screen print, a barbell seen end-on as three stacked concentric discs balanced on a narrow
+full-bleed mid-century modern abstract screen print, a barbell seen end-on as three stacked concentric discs balanced on a narrow
 vermilion triangle, collaged with a faint 19th-century technical drawing of a lever and fulcrum in fine black line,
-limited palette of vermilion red, mustard yellow and sky blue with deep navy on aged cream paper, bold centered
-composition with wide margins, flat color, subtle paper grain, speckled worn ink, slight print misregistration,
-1960s hard-edge painting and Swiss poster design
---ar 1:1 --no photograph, 3d render, glossy, neon, glow, text, letters, numbers, logo, watermark, frame, faces
+limited palette of vermilion red, mustard yellow and sky blue with deep navy on aged cream paper that fills the
+entire frame edge to edge, bold centered motif with open space around it, flat color, subtle paper grain, speckled
+worn ink, slight print misregistration, 1960s hard-edge painting and Swiss poster design
+--ar 1:1 --no border, margin, paper edge, mat, frame, vignette, torn edge, photograph, 3d render, glossy, neon, glow,
+text, letters, numbers, chemical symbols, formulas, molecules, labels, logo, watermark, faces
 ```
 
 **Example: Cardio**
 
 ```
-mid-century modern abstract screen print, a runner in profile reduced to flat geometric shapes and repeated five
+full-bleed mid-century modern abstract screen print, a runner in profile reduced to flat geometric shapes and repeated five
 times in staggered overlapping layers like a motion echo, each layer a different ink, beneath a large sky blue sun
 disc, collaged with a faint Victorian chronophotography strip, limited palette of sky blue, burnt orange, mustard and
-teal with deep navy on aged cream paper, bold centered composition, flat color, paper grain, speckled worn ink
---ar 1:1 --no photograph, 3d render, glossy, neon, glow, text, letters, numbers, logo, watermark, frame, facial features
+teal with deep navy on aged cream paper that fills the entire frame edge to edge, bold centered motif, flat color,
+paper grain, speckled worn ink
+--ar 1:1 --no border, margin, paper edge, mat, frame, vignette, torn edge, photograph, 3d render, glossy, neon, glow,
+text, letters, numbers, logo, watermark, facial features
 ```
+
+**Example: Supplements** (the prompt behind the current image)
+
+```
+full-bleed mid-century modern abstract screen print, a scoop seen from above as a large mustard yellow disc holding
+a small heap of sky blue and vermilion dots, with a short thick navy arc for the handle, collaged with a faint
+fine-line technical drawing of concentric measuring rings and ruled guide lines like an old engineering blueprint,
+limited palette of mustard yellow, sky blue and vermilion red with deep navy on aged cream paper that fills the
+entire frame edge to edge, bold centered motif with open space around it, flat color, subtle paper grain, speckled
+worn ink, slight print misregistration, 1960s hard-edge painting and Swiss poster design
+--ar 1:1 --no border, margin, paper edge, mat, frame, vignette, torn edge, photograph, 3d render, glossy, neon, glow,
+text, letters, numbers, chemical symbols, formulas, molecules, labels, logo, watermark, faces
+```
+
+**Example: Creatine** (the prompt behind the current image)
+
+```
+full-bleed mid-century modern abstract screen print, a stepped pyramid of small stacked squares and faceted crystal
+shapes in mustard yellow and ochre, rising beneath a large sky blue disc, collaged with a faint 19th-century
+mineralogy engraving of a single quartz crystal in fine black line, limited palette of mustard yellow, ochre and sky
+blue with deep navy on aged cream paper that fills the entire frame edge to edge, bold centered motif with open
+space around it, flat color, subtle paper grain, speckled worn ink, slight print misregistration, 1960s hard-edge
+painting and Swiss poster design
+--ar 1:1 --no border, margin, paper edge, mat, frame, vignette, torn edge, photograph, 3d render, glossy, neon, glow,
+text, letters, numbers, chemical symbols, formulas, molecules, labels, logo, watermark, powder, spoon, faces
+```
+
+These two are the first finished Training Evidence images: use them as `--sref` references for the rest of the set.
