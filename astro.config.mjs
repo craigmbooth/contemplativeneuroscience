@@ -17,6 +17,8 @@ export default defineConfig({
   // Every page is served as /slug/ (directory index), matching the Jekyll permalinks.
   trailingSlash: 'always',
   build: { format: 'directory' },
+  // Retired URLs (a site's `redirects`), kept alive as redirect pages.
+  redirects: { ...site.redirects },
   markdown: {
     // remark/rehype pipeline plus :term{id="..."} glossary tooltips, image
     // width/height, and captioned figures for images with alt text.

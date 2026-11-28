@@ -95,6 +95,7 @@ Front matter is parsed by a strict YAML parser: continuation lines of a multi-li
 
 Every URL from the Jekyll site is preserved (pages, `/css/*.css`, `/assets/js/*.js` and `*.min.js`, `/feed.xml`, `/sitemap.xml`, all images). Keep it that way:
 - `trailingSlash: 'always'` + `build.format: 'directory'` give `/slug/` URLs like Jekyll's `/:title/`.
+- When a page is retired, keep its URL alive with a redirect: `redirects` in the site's `site.ts` (Astro writes a small noindex page that forwards to the new address). The old Brain parent theme, `/themes/neurological-correlates/`, forwards to the Brain section of Research Themes this way. Leave retired images in `public/`.
 - The sitemap is a single `/sitemap.xml` (robots.txt and Search Console point at it); do not swap in `@astrojs/sitemap`, which emits a sitemap index at a different URL.
 
 ## Styles

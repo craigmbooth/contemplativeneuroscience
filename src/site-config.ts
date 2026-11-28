@@ -41,6 +41,11 @@ export interface SiteConfig {
    * appears exactly once, as a parent or in a group's `themes`; anything else fails the build.
    */
   themeGroups: readonly ThemeGroup[];
+  /**
+   * Retired URLs and where they now point, e.g. { '/themes/old-theme/': '/themes/#group' }.
+   * Each becomes a small page that redirects (Astro's static redirects), so old links keep working.
+   */
+  redirects?: Readonly<Record<string, string>>;
   /** Google Analytics measurement ID (gtag.js); without one the pages carry no analytics. */
   analyticsId?: string;
   /** Email list (MailerLite). */

@@ -43,7 +43,7 @@ const schema = collectionPageSchema({
 
   {groups.map(({ group, entries }) => (
     <section class="theme-group">
-      <h2 class="theme-group-heading">
+      <h2 class="theme-group-heading" id={group.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}>
         {group.parent ? <a href={themeUrl(group.parent)}>{group.title}</a> : group.title}
       </h2>
       <ol class="theme-index">
