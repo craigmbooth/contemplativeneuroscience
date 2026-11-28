@@ -132,7 +132,7 @@ contemplative atmosphere
 
 ## Training Evidence
 
-*Draft direction, from five reference covers the site owner liked (cover art in the Waking Up meditation app). The style is mid-century modern abstraction. Describe it in prompts with the words below; never use another product's covers as style references or recreate a specific cover. Supplements and Creatine, all four Strength topics, the home banner and the logo have their final images; the Strength, Cardio, Intervals, Fitness and Longevity, Lifting and Cardio, Protein, Caffeine, Recovery, and Cold and Heat theme images are still placeholders in `sites/training/public/assets/images/`.*
+*Draft direction, from five reference covers the site owner liked (cover art in the Waking Up meditation app). The style is mid-century modern abstraction. Describe it in prompts with the words below; never use another product's covers as style references or recreate a specific cover. Every theme, the home banner and the logo now have their final images.*
 
 ### What the References Have in Common
 
@@ -167,21 +167,21 @@ Themes are grouped: four parents (Strength, Cardio, Supplements, Recovery), each
 
 | Theme (`theme_key`) | Motif ideas | Collage element ideas |
 |---|---|---|
-| Strength Training (`strength`), parent | A barbell seen end-on as stacked concentric discs (the plates), or a long horizontal bar with discs at each end balanced over a triangle | A fine technical drawing of a lever and fulcrum; a 19th-century anatomical engraving of an arm |
+| Strength Training (`strength`), parent | **Made:** a barbell end-on as two stacked rings (vermilion, mustard, navy) with a small sky blue disc on top, balanced on a vermilion triangle, with a faint lever-and-fulcrum line drawing | A fine technical drawing of a lever and fulcrum; a 19th-century anatomical engraving of an arm |
 | Muscle Hypertrophy (`hypertrophy`), under Strength | **Made:** a wave of fine vermilion fibre lines curling into a half-moon over a navy hill, a small sky blue disc in its curl | A faint engraving of muscle fibres, cropped into a circle |
 | Training Volume and Frequency (`training-volume`), under Strength | **Made:** two towers of vermilion and mustard plates, one taller, on a slate blue ground (cropped from the original to remove cream strips at the sides) | A small engraving of a metronome |
 | Load and Effort (`load-and-effort`), under Strength | **Made:** a large navy disc pressing down on a vermilion arch over pale blue, on a mustard triangle | An engraved coiled spring, squeezed between the disc and the triangle |
 | Strength Training and Health (`strength-and-health`), under Strength | **Made:** a tall vermilion bone-like column in front of a sky blue sun disc, standing on a navy half-moon on a thin horizon line | None: the flat shapes alone worked |
-| Cardio (`cardio`), parent | Running-track lanes as concentric arcs in coloured bands, under a sun disc; a profile repeated in staggered layers, like a motion echo | A Victorian chronophotography sequence of a runner; a faint heart-rate trace in fine ruled line |
-| Interval Training (`intervals`), under Cardio | Alternating tall and short bars or blocks in a rhythm, like a work-and-rest pattern; a sun disc cut into segments | A stopwatch dial engraving; a fine ruled chart of alternating peaks |
-| Fitness and Longevity (`fitness-and-longevity`), under Cardio | A long road or path of sky blue and teal bands curving away toward a low sun disc on the horizon | A faint unlabeled engraving of an hourglass |
-| Lifting and Cardio Together (`lifting-and-cardio`), under Cardio | Two interlocking rings, one vermilion (lifting) and one sky blue (cardio), overlapping where their inks mix | A faint fine-line engraving of a pair of gears meshing |
+| Cardio (`cardio`), parent | **Made:** a running figure repeated six times in overlapping layers from teal through navy to burnt orange, in front of a large sky blue sun, with a faint chronophotography strip behind | A Victorian chronophotography sequence of a runner; a faint heart-rate trace in fine ruled line |
+| Interval Training (`intervals`), under Cardio | **Made:** alternating tall and short sky blue and mustard bars rising and falling over a half-set sky blue sun, on a navy base with a faint trace line | A stopwatch dial engraving; a fine ruled chart of alternating peaks |
+| Fitness and Longevity (`fitness-and-longevity`), under Cardio | **Made:** sky blue and navy stripes running to a low vermilion sun on the horizon, a faint hourglass in the sky | A faint unlabeled engraving of an hourglass |
+| Lifting and Cardio Together (`lifting-and-cardio`), under Cardio | **Made:** two interlocking rings, vermilion and sky blue, overprinting to deep violet where they cross | A faint fine-line engraving of a pair of gears meshing |
 | Supplements (`supplements`), parent | **Made:** a scoop seen from above as a large mustard disc holding a heap of sky blue and vermilion dots, with a navy handle. Leading ink: mustard | Concentric measuring rings and ruled guide lines, like an old engineering blueprint |
 | Creatine (`creatine`), under Supplements | **Made:** a stepped pyramid of mustard and ochre blocks, shading to navy on one side, under a large sky blue disc | A 19th-century mineralogy engraving of a single quartz crystal |
-| Protein (`protein`), under Supplements | A large mustard disc stacked over smaller burnt-orange and cream discs, like a column of scoops or eggs, balanced on a navy base | A faint 19th-century engraving of a wheat sheaf |
-| Caffeine (`caffeine`), under Supplements | A coffee bean reduced to two mustard half-ovals split by a curved navy seam, under three rising sky blue arcs like steam | A faint unlabeled engraving of a coffee plant branch |
-| Recovery (`recovery`), parent of Cold and Heat | A half-moon resting in a cradle of soft teal and dusty blue-grey arcs, calm and horizontal. Leading ink: teal | A faint engraving of a resting figure's outline reduced to a single curved line |
-| Cold and Heat (`cold-and-heat`), under Recovery | A disc split vertically, the left half teal with fine horizontal ripple lines (cold water), the right half vermilion with rising wavy lines (heat) | A faint unlabeled engraving of a thermometer |
+| Protein (`protein`), under Supplements | **Made:** a stack of bowls and discs (mustard, orange, sky blue, cream, navy) with a wheat sheaf standing through them | A faint 19th-century engraving of a wheat sheaf |
+| Caffeine (`caffeine`), under Supplements | **Made:** a mustard bowl with a navy ribbon rising into orange and blue steam beside a fine coffee-plant engraving | A faint unlabeled engraving of a coffee plant branch |
+| Recovery (`recovery`), parent of Cold and Heat | **Made:** a pale half-moon setting into a deep teal bowl of nested arcs, with a fine line of a reclining figure inside (a white border was cropped off) | A faint engraving of a resting figure's outline reduced to a single curved line |
+| Cold and Heat (`cold-and-heat`), under Recovery | **Made:** a disc split down the middle, teal with fine ripple lines on the left and vermilion with wavy heat lines on the right | A faint unlabeled engraving of a thermometer |
 
 ### Avoid
 
