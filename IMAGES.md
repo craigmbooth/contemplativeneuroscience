@@ -132,7 +132,7 @@ contemplative atmosphere
 
 ## Training Evidence
 
-*Draft direction, from five reference covers the site owner liked (cover art in the Waking Up meditation app). The style is mid-century modern abstraction. Describe it in prompts with the words below; never use another product's covers as style references or recreate a specific cover. Supplements and Creatine, and all four Strength topics, have their final images; the other theme images, the banner and the logo are still placeholders in `sites/training/public/assets/images/`.*
+*Draft direction, from five reference covers the site owner liked (cover art in the Waking Up meditation app). The style is mid-century modern abstraction. Describe it in prompts with the words below; never use another product's covers as style references or recreate a specific cover. Supplements and Creatine, all four Strength topics, the home banner and the logo have their final images; the Strength, Cardio and Intervals theme images are still placeholders in `sites/training/public/assets/images/`.*
 
 ### What the References Have in Common
 
@@ -184,8 +184,8 @@ Recreating or closely imitating any existing cover or artist; photographs or rea
 ### Placements
 
 - **Theme images:** square and full-bleed, with the motif inside the central two-thirds (the share card crops the sides). Bold flat shapes read well at 240px, so keep collage detail secondary.
-- **Banner** (2048×835, behind the white site title): use a deep navy ground (not cream, or the white title disappears), with the shapes along the bottom and edges and the middle left quiet. For example, a row of rising sun-discs and arcs across the lower third.
-- **Logo:** a single geometric mark that works at 36px, for example a barbell end-on as two concentric discs in sky blue and vermilion on cream.
+- **Banner** (2048×835, behind the white site title): a deep navy ground (not cream, or the white title disappears), with the shapes along the edges and the middle left quiet. **Made:** running-track lane arcs in vermilion, mustard and sky blue (one ink per theme family) sweep in from the left and curve along the bottom, with a small sky blue sun disc high on the right and plain speckled navy in the middle. Midjourney added a white border, which was cropped off before resizing. Prompt: `flat straight-on scan of a full-bleed mid-century modern abstract screen print, the artwork alone filling the whole wide image, a deep navy ground with concentric running-track lane arcs sweeping in from the lower left and lower right corners in bands of vermilion red, mustard yellow and sky blue, a small sky blue sun disc high on the right, the whole center and the bottom center left as plain empty deep navy, flat color, subtle paper grain, speckled worn ink, slight print misregistration, 1960s hard-edge painting and Swiss graphic design --ar 5:2 --no border, margin, paper edge, mat, frame, mockup, room, wall, interior, furniture, gallery, hanging, easel, perspective, shadow, vignette, cream background, photograph, 3d render, glossy, neon, glow, text, letters, numbers, labels, logo, watermark, faces, people, stadium`.
+- **Logo:** must read at 16–36px inside a circle (the avatar and favicons are round), on a cream ground so it stands out against the navy top bar and banner. **Made:** a sister to Contemplative Neuroscience's galaxy head: a navy head-and-neck silhouette in profile facing right, filled with nested bands of vermilion, mustard and sky blue rising from the neck into the head like track lanes, on cream paper. Prompt: `flat straight-on scan of a mid-century modern abstract screen print, the artwork alone filling the whole image, one bold silhouette of a human head and neck in profile facing right, large and centered, filled with a few thick sweeping running-track lane arcs in bands of vermilion red, mustard yellow and sky blue curving from the back of the head toward the brow, outlined in deep navy, on plain warm cream paper, simple bold shapes that still read at tiny sizes, flat color, subtle paper grain, slight print misregistration, 1960s Swiss graphic design --ar 1:1 --no text, letters, numbers, eyes, mouth, facial features, hair detail, mockup, room, wall, frame, border, photograph, 3d render, glossy, gradient, neon, glow, multiple figures, watermark`. The square source becomes `logo_sm.png` (400) and `logo-96.png`, and round-cut favicons (16, 32, `favicon.ico`), `apple-touch-icon.png` (180) and the Android icons (192, 512).
 - **Wide video thumbnails or covers:** use `--ar 16:9`, with the motif centred and the sides left as plain paper so titles can sit beside it.
 
 ### Prompt Recipe
@@ -205,6 +205,15 @@ text, letters, numbers, chemical symbols, formulas, molecules, labels, logo, wat
 "Full-bleed" at the start, "fills the entire frame edge to edge", "open space around it" (never "wide margins", which produces a border) and the border words in `--no` keep the paper running to the edge. Words like "print" and "poster" also tempt Midjourney into mockups: the artwork framed, hung on a wall or sitting in a room. "Flat straight-on scan of … the artwork alone filling the whole image", "Swiss graphic design" (not "Swiss poster design") and the room words in `--no` prevent that. If mockups persist, add `--style raw`. The prompts here are wrapped for reading; paste each as one line.
 
 Once a few covers exist that you like, use two or three of them as `--sref` style references to keep the set consistent (only images made for this site, never the reference covers). Generate several, and pick the one that reads at 240px and keeps the motif inside the middle two-thirds.
+
+**Style references (`--sref`) in practice:**
+
+- **Which images:** references from the same family, so siblings share inks and line work. Strength and its topics: `hypertrophy` and `strength-and-health` (vermilion). Supplements and Creatine: `supplements` and `creatine` (mustard). Cardio and Intervals: whichever of them is made first (sky blue).
+- **Order:** make a parent's image with its sub-themes' images as references, or the first of a family and then use it for the rest. Intervals waits for Cardio.
+- **Weight (`--sw`):** about 150 for a sibling in the same family; about 50 when borrowing only paper texture and print feel from another family (for example a Supplements image behind a Strength prompt).
+- **Ground:** references pull the ground colour with them. Cream references make a navy banner come out light, and the navy banner makes a cream theme image come out dark. When the ground differs, keep the weight low (80–100), state the ground firmly in the prompt and add the wrong ground to `--no` (`cream background`).
+- **The images:** the site isn't public yet, so upload the 800px files from `sites/training/public/assets/images/themes/` to Midjourney and use those URLs. Once the site is live, `https://trainingevidence.com/assets/images/themes/<theme_key>.webp` works too.
+- The reference sets the style, not the subject: the prompt still has to describe the new motif in full.
 
 **Example: Strength**
 
@@ -256,4 +265,4 @@ painting and Swiss graphic design
 text, letters, numbers, chemical symbols, formulas, molecules, labels, logo, watermark, powder, spoon, faces
 ```
 
-These two are the first finished Training Evidence images: use them as `--sref` references for the rest of the set.
+These two were the first finished Training Evidence images; see "Style references" above for which references to use for each family.
