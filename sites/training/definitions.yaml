@@ -849,3 +849,535 @@
   name: "Visual Analog Scale (VAS)"
   def: "A visual analog scale is a simple way to rate a feeling such as pain or soreness: a person marks a point on a line, often 100 mm long, between two extremes such as \"no soreness\" and \"worst soreness imaginable\". The distance from the start of the line gives the score. It is quick and widely used, but it is a self-report, so it depends on how each person interprets the line."
   wiki: Visual_analogue_scale
+
+- term: affect
+  title: Affect
+  def: "In psychology, affect is the basic sense of feeling good or bad at a given moment, from pleasure to displeasure. Exercise researchers measure it during a workout because it is an immediate, gut-level response, unlike enjoyment, which involves thinking back on and judging the experience."
+  wiki: Affect_(psychology)
+
+- term: albuminuria
+  title: Albuminuria
+  def: "Albuminuria is the leaking of albumin, a protein in the blood, into the urine. Healthy kidneys let very little through, so a raised amount is used as an early sign of kidney damage and to stage kidney disease."
+  wiki: Albuminuria
+
+- term: anaerobic_threshold
+  title: Anaerobic Threshold
+  def: "The anaerobic threshold is the exercise intensity above which the body can no longer clear lactate as fast as it is produced, so lactate builds up in the blood and breathing quickens sharply. Below it, an effort can be held for a long time; above it, fatigue comes much sooner. It is often estimated from breathing measurements (the ventilatory threshold) or from blood lactate."
+  wiki: Anaerobic_threshold
+
+- term: aponeurosis
+  title: Aponeurosis
+  def: "An aponeurosis is a flat, sheet-like band of tough connective tissue, similar to a tendon, that attaches muscle fibers and passes their force on to a tendon or bone. In the hamstrings, some researchers have suggested that a small upper aponeurosis in the biceps femoris long head may raise the risk of a strain injury."
+  wiki: Aponeurosis
+
+- term: atp
+  title: ATP
+  name: "Adenosine Triphosphate (ATP)"
+  def: "Adenosine triphosphate (ATP) is the molecule cells use as their immediate source of energy. Breaking off one of its phosphate groups releases energy and leaves ADP and a free phosphate, and cells then rebuild ATP. In muscle and brain, phosphocreatine helps rebuild ATP quickly during bursts of demand."
+  wiki: Adenosine_triphosphate
+
+- term: atrial_fibrillation
+  title: Atrial Fibrillation
+  def: "Atrial fibrillation is a common heart rhythm disorder in which the heart's upper chambers beat irregularly and often fast instead of in a steady rhythm. It can cause palpitations, breathlessness and tiredness, and it raises the risk of stroke."
+  wiki: Atrial_fibrillation
+
+- term: autoregulation
+  title: Autoregulation
+  def: "In strength training, autoregulation means adjusting a workout to how the lifter is performing on the day, rather than following numbers fixed in advance. The weight can be adjusted (by effort ratings or by how fast the bar moves), and so can the amount of work, for example by ending a set once bar speed drops by a set percentage. It contrasts with percentage-based training, where loads are set from a one-rep max measured before the program."
+
+- term: bioelectrical_impedance_analysis
+  title: BIA
+  name: "Bioelectrical Impedance Analysis (BIA)"
+  def: "Bioelectrical impedance analysis estimates body composition by passing a small, harmless electrical current through the body and measuring how much it is resisted. Lean tissue, which holds more water, conducts better than fat, so the reading is converted into estimates of fat mass and fat-free mass. It is quick and cheap, but the estimates shift with hydration, food and recent exercise, and are less precise than a DXA scan."
+  wiki: Bioelectrical_impedance_analysis
+
+- term: blood_brain_barrier
+  title: Blood–Brain Barrier
+  def: "The blood–brain barrier is the tightly sealed lining of the brain's blood vessels, which controls what passes from the blood into the brain. It keeps out many substances in the blood, so some nutrients, including creatine, can only get in through dedicated transporter proteins."
+  wiki: Blood–brain_barrier
+
+- term: blood_flow_restriction
+  title: Blood Flow Restriction Training
+  def: "Blood flow restriction (BFR) training is exercise done with an inflatable cuff or tight band around the top of an arm or leg, which partly restricts blood flow to the working muscles. It is usually combined with light loads, around 20–30% of a one-repetition maximum, or with slow walking. It is also called occlusion training or KAATSU."
+  wiki: Blood_flow_restriction_training
+
+- term: blood_pressure
+  title: Blood Pressure
+  def: "Blood pressure is the force of blood pushing against the walls of the arteries, measured in millimeters of mercury (mm Hg). It is written as two numbers: systolic pressure, the peak reached as the heart beats, and diastolic pressure, the lowest point between beats. Exercise studies usually measure it at rest."
+  wiki: Blood_pressure
+
+- term: bonferroni_correction
+  title: Bonferroni Correction
+  def: "The Bonferroni correction is a way of allowing for the extra chance of a false positive when a study runs many statistical tests. It divides the usual significance threshold (often 0.05) by the number of tests, so each result has to clear a stricter bar. How much protection it gives depends on how many tests are counted."
+  wiki: Bonferroni_correction
+
+- term: catecholamines
+  title: Catecholamines
+  def: "Catecholamines are a family of hormones and nerve messengers that includes adrenaline (epinephrine), noradrenaline (norepinephrine) and dopamine. Adrenaline and noradrenaline drive the body's fight-or-flight response, raising heart rate and releasing fuel for the muscles. Some of what the body makes passes into the urine, so overnight urine levels are used as a rough gauge of the activity of the sympathetic nervous system."
+  wiki: Catecholamine
+
+- term: chronic_kidney_disease
+  title: CKD
+  name: "Chronic Kidney Disease (CKD)"
+  def: "Chronic kidney disease is a long-term loss of kidney function, diagnosed from a low glomerular filtration rate or signs of kidney damage such as protein in the urine lasting three months or more. It often progresses slowly and without symptoms, and can end in kidney failure. Diabetes and high blood pressure are its most common causes."
+  wiki: Chronic_kidney_disease
+
+- term: cognitive_behavioral_therapy
+  title: CBT
+  name: "Cognitive Behavioral Therapy (CBT)"
+  def: "Cognitive behavioral therapy is a structured talking therapy that helps people notice and change unhelpful patterns of thinking and behavior. It is one of the best-studied psychological treatments for depression and anxiety, usually delivered over a set number of sessions."
+  wiki: Cognitive_behavioral_therapy
+
+- term: collagen_peptides
+  title: Collagen Peptides
+  def: "Collagen peptides are short chains of amino acids made by breaking down collagen, the main structural protein of tendons, ligaments, skin and bone, usually from animal hides, bones or fish. Sold as powders, they are rich in glycine, proline and hydroxyproline but low in essential amino acids such as leucine, which is why they are usually ranked as a lower-quality protein for building muscle."
+  wiki: Hydrolyzed_collagen
+
+- term: core_temperature
+  title: Core Temperature
+  def: "Core temperature is the temperature deep inside the body, around the vital organs, as opposed to the temperature of the skin. In exercise research it is often measured with a thin probe inserted into the rectum (rectal temperature), which gives a steady reading during a run or ride. A lower core temperature during exercise in the heat is a sign that the body is shedding heat more effectively."
+  wiki: Human_body_temperature
+
+- term: creatinine
+  title: Creatinine
+  def: "Creatinine is a waste product made when muscles break down creatine, and the kidneys clear it from the blood into the urine. Doctors use its level in the blood, or how fast the kidneys clear it, to estimate kidney function. Blood creatinine also depends on muscle mass, diet and creatine supplements, not only on the kidneys."
+  wiki: Creatinine
+
+- term: digit_span
+  title: Digit Span
+  def: "A digit span test measures short-term memory by reading or showing a sequence of numbers and asking the person to repeat it, either in the same order (forward) or in reverse (backward). The sequences get longer until the person makes mistakes, and the score is the longest sequence or the number of sequences recalled correctly. Similar tests use positions of blocks or letters instead of digits."
+  wiki: Memory_span
+
+- term: dynapenia
+  title: Dynapenia
+  def: "Dynapenia is the loss of muscle strength and power that comes with aging, as distinct from sarcopenia, the loss of muscle mass. Strength tends to fall faster than muscle size in older age, which researchers attribute partly to changes in the nervous system's ability to activate muscle."
+  wiki: Dynapenia
+
+- term: echocardiography
+  title: Echocardiography
+  def: "Echocardiography is an ultrasound scan of the heart. It shows the heart's chambers, walls and valves as they move, so doctors can measure the size of the chambers and how strongly the heart pumps, without radiation or needles."
+  wiki: Echocardiography
+
+- term: ejection_fraction
+  title: Ejection Fraction
+  def: "Ejection fraction is the percentage of the blood in the heart's left ventricle that is pumped out with each beat. In healthy hearts it is usually above about 50%; a value of 35% or lower means the heart muscle is pumping weakly. It is usually measured with an ultrasound scan of the heart."
+  wiki: Ejection_fraction
+
+- term: erythropoietin
+  title: EPO
+  name: "Erythropoietin (EPO)"
+  def: "Erythropoietin is a hormone, made mainly by the kidneys, that tells the bone marrow to produce more red blood cells, which carry oxygen. The body releases more of it when oxygen is scarce, for example at altitude. A synthetic version is banned in sport because extra red blood cells can raise endurance."
+  wiki: Erythropoietin
+
+- term: feeling_scale
+  title: Feeling Scale
+  def: "The Feeling Scale is a single question that asks people how good or bad they feel right now, answered on an 11-point scale from −5 (very bad) to +5 (very good). It is quick enough to ask repeatedly during exercise, so researchers use it to track pleasure and displeasure as a workout goes on."
+
+- term: frailty
+  title: Frailty
+  def: "Frailty is a state of reduced physical reserve in older age that makes a person more vulnerable to falls, disability, hospital stays and death. A common way to diagnose it, Fried's criteria, counts five signs: unintended weight loss, exhaustion, weakness, slow walking and low physical activity. Three or more signs count as frailty and one or two as pre-frailty, an earlier stage."
+  wiki: Frailty_syndrome
+
+- term: funnel_plot
+  title: Funnel Plot
+  def: "A funnel plot is a chart used in meta-analyses that plots each study's result against how precise it is. If the studies are an unbiased sample, they should spread out evenly in a funnel shape around the overall result, wider at the bottom where the small, imprecise studies sit. A lopsided funnel can point to missing studies or to small studies with unusual results, though it can also arise from real differences between studies."
+  wiki: Funnel_plot
+
+- term: gait_speed
+  title: Gait Speed
+  def: "Gait speed is how fast a person walks, usually timed over a short distance at their normal pace and reported in meters per second. In older adults it is used as a simple measure of physical function, and slow walking is one of the criteria for frailty and for some definitions of sarcopenia."
+  wiki: Preferred_walking_speed
+
+- term: gdf15
+  title: GDF15
+  name: "Growth Differentiation Factor 15 (GDF15)"
+  def: "Growth differentiation factor 15 (GDF15) is a hormone released by many tissues when they are under stress. It acts on the brain to reduce appetite and food intake. Its blood levels rise in illness, pregnancy and with some drugs, and researchers are exploring it as a marker of physiological stress."
+  wiki: GDF15
+
+- term: glycogen
+  title: Glycogen
+  def: "Glycogen is the form in which the body stores carbohydrate, mainly in muscle and the liver. Muscles break it down for fuel during exercise, especially hard exercise, and refill it from the carbohydrate in food afterwards. Low muscle glycogen makes hard endurance work harder to sustain."
+  wiki: Glycogen
+
+- term: grip_strength
+  title: Grip Strength
+  name: "Grip Strength (Handgrip Strength)"
+  def: "Grip strength is the force a person can produce squeezing a handheld device called a dynamometer. It is quick, cheap and portable, so it is the most common strength test in older adults and is part of many definitions of sarcopenia, though it reflects the hand and forearm rather than the legs."
+  wiki: Grip_strength
+
+- term: hamstring_strain
+  title: Hamstring Strain
+  def: "A hamstring strain is a tear of the muscle fibers or connective tissue in one of the hamstring muscles at the back of the thigh, often called a pulled hamstring. It usually happens during fast running, and most often affects the biceps femoris long head. It is one of the most common injuries in sports that involve sprinting."
+  wiki: Hamstring_strain
+
+- term: heart_failure
+  title: Heart Failure
+  def: "Heart failure is a long-term condition in which the heart can't pump enough blood to meet the body's needs, causing breathlessness, tiredness and fluid build-up. In heart failure with reduced ejection fraction, the main pumping chamber squeezes weakly and pushes out a smaller share of its blood with each beat than normal. Doctors often grade symptoms with the New York Heart Association classes, from I (no limits on ordinary activity) to IV (symptoms at rest)."
+  wiki: Heart_failure
+
+- term: heat_acclimation
+  title: Heat Acclimation
+  def: "Heat acclimation is the set of changes the body makes after repeated exposure to heat, such as sweating sooner and more, a lower heart rate and a lower body temperature during exercise in the heat. In sport it usually means deliberately training in hot conditions, often in a heated lab chamber, for one to two weeks before competing somewhere hot. It fades again over the weeks after the heat exposures stop."
+  wiki: Cold_and_heat_adaptations_in_humans
+
+- term: hypertension
+  title: Hypertension
+  def: "Hypertension, or high blood pressure, means resting blood pressure that stays raised over time, traditionally defined as 140 mm Hg systolic or 90 mm Hg diastolic and above. It is one of the main risk factors for heart disease, stroke and heart failure that can be changed, through medication or lifestyle."
+  wiki: Hypertension
+
+- term: isotonic_contraction
+  title: Isotonic Contraction
+  def: "An isotonic contraction is one in which a muscle moves a constant load through a range of motion, as when lifting a barbell or pushing a leg press. Strength tests built on it, such as the one-repetition maximum, measure the heaviest load someone can move. It is the kind of contraction most weight training uses."
+  wiki: Isotonic contraction
+
+- term: ketone_bodies
+  title: Ketone Bodies
+  def: "Ketone bodies (chiefly beta-hydroxybutyrate and acetoacetate) are fuels the liver makes from fat when carbohydrate is scarce, as in fasting, starvation or a very low-carbohydrate diet. The brain, heart and muscles can burn them instead of glucose. Their level in the blood normally sits well below 0.5 millimoles per liter and rises over days of fasting."
+  wiki: Ketone_bodies
+
+- term: ketone_ester
+  title: Ketone Ester
+  def: "A ketone ester is a compound, usually taken as a drink, that raises blood ketone levels within minutes, without fasting or a special diet. The one most used in research, (R)-3-hydroxybutyl (R)-3-hydroxybutyrate, is broken down in the body into the ketone body beta-hydroxybutyrate. Ketone esters raise blood ketones higher than ketone salts, the other main form of ketone supplement."
+  wiki: Ketone_ester
+
+- term: low_back_pain
+  title: Low Back Pain
+  def: "Low back pain is pain in the lower back, between the bottom of the ribs and the creases at the bottom of the buttocks, with or without pain into the legs. It is called chronic when it lasts 12 weeks or longer, and non-specific when no particular cause, such as a fracture, infection or trapped nerve, can be found, which is the case for most people with it."
+  wiki: Low_back_pain
+
+- term: magnetic_resonance_spectroscopy
+  title: MRS
+  name: "Magnetic Resonance Spectroscopy (MRS)"
+  def: "Magnetic resonance spectroscopy (MRS) uses an MRI scanner to measure chemicals rather than take pictures. It picks up the signals of particular molecules in a chosen block of tissue, such as creatine, phosphocreatine or ATP in the brain, without any injection. The signals are small, so results are usually given as ratios between chemicals rather than exact amounts."
+  wiki: In_vivo_magnetic_resonance_spectroscopy
+
+- term: major_depressive_disorder
+  title: Major Depressive Disorder
+  def: "Major depressive disorder is a mental health condition marked by low mood or loss of interest and pleasure lasting at least two weeks, along with symptoms such as poor sleep, low energy, trouble concentrating and feelings of worthlessness. Research studies usually identify it by a clinician's diagnosis or by a score above a set cut-off on a symptom questionnaire."
+  wiki: Major_depressive_disorder
+
+- term: manual_therapy
+  title: Manual Therapy
+  def: "Manual therapy is hands-on treatment in which a practitioner moves, presses or stretches a patient's joints, muscles and soft tissues, as in spinal manipulation, mobilization and massage. Physiotherapists, chiropractors and osteopaths all use it."
+  wiki: Manual_therapy
+
+- term: maximal_metabolic_steady_state
+  title: Maximal Metabolic Steady State
+  name: "Maximal Metabolic Steady State (MMSS)"
+  def: "The maximal metabolic steady state is the highest exercise intensity at which the body's energy supply can hold steady, so that blood lactate and oxygen uptake level off rather than keep rising. Above it, fatigue builds steadily and the pace can be held for only a limited time. Studies estimate it in several ways, including the lactate threshold, the maximal lactate steady state, critical speed and the ventilatory threshold."
+  wiki: Lactate_threshold
+
+- term: maximum_heart_rate
+  title: Maximum Heart Rate
+  def: "Maximum heart rate is the highest number of beats per minute a person's heart reaches during all-out exercise. Training intensity is often prescribed as a percentage of it, for example 60% to 70% for moderate exercise and 85% to 95% for hard intervals. It is best measured in an exercise test, since formulas based on age can be far off for individuals and heart medicines such as beta-blockers lower it."
+  wiki: Heart_rate
+
+- term: mckenzie_method
+  title: McKenzie Method
+  def: "The McKenzie method is a physiotherapy approach to back and neck pain built on repeated movements and sustained positions in particular directions, chosen for each patient by how their symptoms respond. Patients are taught to carry on the exercises themselves."
+  wiki: McKenzie_method
+
+- term: medium_chain_triglycerides
+  title: Medium-Chain Triglycerides
+  name: "Medium-Chain Triglycerides (MCT)"
+  def: "Medium-chain triglycerides (MCTs) are fats built from shorter fatty acids than most dietary fats, found in coconut and palm kernel oil and sold as MCT oil. They are absorbed and burned quickly. In supplement studies they are sometimes used as a control drink that matches another drink's calories."
+  wiki: Medium-chain_triglyceride
+
+- term: melatonin
+  title: Melatonin
+  def: "Melatonin is a hormone made by the pineal gland in the brain, mainly at night, that helps set the body clock and signals that it is time to sleep. Light, especially bright and blue light reaching the eyes in the evening, suppresses its release."
+  wiki: Melatonin
+
+- term: minimal_clinically_important_difference
+  title: Minimal Clinically Important Difference
+  def: "The minimal clinically important difference is the smallest change in a measure, such as body weight or a symptom score, that is judged large enough to matter to patients or their health. Researchers set it separately for each measure. A result can be statistically significant yet smaller than this threshold, which means it may be real but too small to make much practical difference."
+  wiki: Minimal_important_difference
+
+- term: motor_control_exercise
+  title: Motor Control Exercise
+  def: "Motor control exercise, also called stabilization or core stability exercise, trains specific deep trunk muscles to improve control and coordination of the spine and pelvis. It usually starts with learning to activate those muscles and progresses to holding that control during more demanding movements and everyday tasks."
+  wiki: Core_stability
+
+- term: mvpa
+  title: MVPA
+  name: "Moderate-to-Vigorous Physical Activity (MVPA)"
+  def: "Moderate-to-vigorous physical activity (MVPA) is movement at least as hard as brisk walking, conventionally 3 or more METs, the effort level that physical activity guidelines count toward their weekly minutes. Moderate activity raises breathing and heart rate noticeably; vigorous activity, such as running, makes talking difficult. Activity monitors classify it by how much movement they record, so cut-offs vary between studies."
+  wiki: Exercise_intensity
+
+- term: nordic_hamstring_curl
+  title: Nordic Hamstring Curl
+  def: "The Nordic hamstring curl is a bodyweight exercise in which a person kneels with the ankles held down and slowly lowers the upright body forward, using the hamstrings to brake the fall for as long as possible. It loads the hamstrings eccentrically (while they lengthen) with the hip kept straight. Programs built around it have been found to reduce hamstring strain injuries in team sports."
+  wiki: Nordic_hamstring_curl
+
+- term: nt_probnp
+  title: NT-proBNP
+  name: "N-Terminal Pro-B-Type Natriuretic Peptide (NT-proBNP)"
+  def: "NT-proBNP is a protein fragment released into the blood when the walls of the heart's chambers are stretched by pressure or volume overload. Doctors use blood levels of it to help diagnose heart failure and to track how severe it is; higher levels generally mean more strain on the heart."
+  wiki: N-terminal_prohormone_of_brain_natriuretic_peptide
+
+- term: odds_ratio
+  title: Odds Ratio
+  def: "An odds ratio compares how likely an outcome is in one group with how likely it is in another. A value of 1 means no difference; 0.5 means the odds were half as high in the first group, and 2 that they were twice as high. When the outcome is uncommon it is close to the ratio of the two groups' risks."
+  wiki: Odds_ratio
+
+- term: oswestry_disability_index
+  title: Oswestry Disability Index
+  def: "The Oswestry Disability Index is a questionnaire that measures how much back pain limits everyday life, covering activities such as lifting, walking, sitting, sleeping and travel. Scores run from 0% (no disability) to 100%. It is self-reported and one of the most widely used outcome measures in back pain research."
+  wiki: Oswestry_Disability_Index
+
+- term: overreaching
+  title: Overreaching
+  def: "Overreaching is the fatigue and drop in performance that follows a period of training harder than the body can fully recover from. When performance recovers and then improves within days it is called functional overreaching, and coaches use it on purpose; when it takes weeks to recover it is non-functional overreaching. A decline lasting months is called overtraining syndrome."
+  wiki: Overtraining
+
+- term: paces
+  title: PACES
+  name: "Physical Activity Enjoyment Scale (PACES)"
+  def: "The Physical Activity Enjoyment Scale is a questionnaire of 18 items, each rated on a 7-point scale between two opposite statements, that measures how much someone enjoyed a bout of exercise. It is usually filled in after the session, so it captures a considered judgment of the workout rather than a feeling in the moment."
+
+- term: pilates
+  title: Pilates
+  def: "Pilates is a system of exercises, done on a mat or on special equipment, that emphasizes control of the trunk, precise movement and breathing. It is often used in rehabilitation as well as for general fitness."
+  wiki: Pilates
+
+- term: plyometrics
+  title: Plyometrics
+  name: "Plyometric Training"
+  def: "Plyometric training uses jumps, hops and bounds, usually with body weight or light loads, in which a muscle is stretched quickly and then shortens forcefully, as when landing and springing straight back up. It trains the muscles and tendons to store and release elastic energy and to produce force quickly. Box jumps, drop jumps and skipping are common examples."
+  wiki: Plyometrics
+
+- term: pnf_stretching
+  title: PNF Stretching
+  name: "Proprioceptive Neuromuscular Facilitation (PNF) Stretching"
+  def: "PNF stretching combines stretching with muscle contractions. A typical version moves a muscle into a stretch, has the person push against resistance for a few seconds, then relaxes and stretches the muscle a little further. It is often done with a partner or therapist."
+  wiki: Proprioceptive_neuromuscular_facilitation
+
+- term: polarized_training
+  title: Polarized Training
+  def: "Polarized training is a way of organizing endurance training in which most of the time (around 75–80%) is spent at easy intensity, a smaller share (around 15–20%) at hard intensity, and very little in between. It contrasts with threshold training, which puts more time into moderately hard 'in-between' effort, and pyramidal training, where time decreases steadily from easy to moderate to hard."
+
+- term: prehypertension
+  title: Prehypertension
+  def: "Prehypertension was a category of blood pressure above normal but below hypertension, defined in a 2003 US guideline as 120–139 mm Hg systolic or 80–89 mm Hg diastolic. Studies used it to describe people at raised risk of developing high blood pressure. Some later guidelines renamed or redrew these categories."
+  wiki: Prehypertension
+
+- term: psychomotor_vigilance_task
+  title: Psychomotor Vigilance Task
+  name: "Psychomotor Vigilance Task (PVT)"
+  def: "The psychomotor vigilance task is a simple reaction-time test: a light or number appears at random intervals and the person presses a button as fast as they can. Over several minutes it measures how well someone stays alert. It is widely used in sleep research because slow responses and lapses rise sharply when people are short of sleep."
+  wiki: Psychomotor_vigilance_task
+
+- term: reps_in_reserve
+  title: RIR
+  name: "Reps in Reserve (RIR)"
+  def: "Reps in reserve (RIR) is a lifter's estimate of how many more repetitions they could have done before failing at the end of a set. Effort scales built on it score a set as 10 when no more repetitions were possible, 9 when one was left, 8 when two were left, and so on. Because it is a guess, its accuracy varies, and it tends to improve closer to failure."
+  wiki: Rating_of_perceived_exertion
+
+- term: ribosome_biogenesis
+  title: Ribosome Biogenesis
+  def: "Ribosomes are the machinery inside cells that builds proteins, and ribosome biogenesis is the process of making new ones. A muscle with more ribosomes has more capacity to build protein. Because most of a cell's RNA is ribosomal RNA, studies often use the total amount of RNA in a muscle sample as a stand-in for its ribosome content."
+  wiki: Ribosome_biogenesis
+
+- term: running_economy
+  title: Running Economy
+  def: "Running economy is how much energy, usually measured as oxygen used, a runner needs to hold a given steady pace below their maximum. A more economical runner uses less oxygen at the same speed, much as a more efficient car uses less fuel. Runners with similar VO2max can differ in economy, which helps explain differences in their race times."
+  wiki: Running_economy
+
+- term: sedentary_time
+  title: Sedentary Time
+  def: "Sedentary time is time spent awake while sitting, reclining or lying with very little energy use, such as watching TV, desk work or driving. In studies with activity monitors it is usually estimated as the minutes when the device records almost no movement. It is not simply the opposite of exercise: someone can meet exercise guidelines and still sit for most of the day."
+  wiki: Sedentary_lifestyle
+
+- term: self_efficacy
+  title: Self-Efficacy
+  def: "Self-efficacy is a person's confidence that they can carry out a particular action, such as doing a workout or sticking to an exercise plan. Psychologists see it as one of the beliefs that shape whether people start a new habit and keep it up. Studies usually measure it with questionnaires asking how confident people feel, from not at all to completely."
+  wiki: Self-efficacy
+
+- term: sleep_efficiency
+  title: Sleep Efficiency
+  def: "Sleep efficiency is the percentage of time in bed that is actually spent asleep. Someone who spends 8 hours in bed and sleeps 7 of them has a sleep efficiency of 87.5%. Healthy sleepers usually score high, and falling efficiency signals more time lying awake."
+  wiki: Sleep_efficiency
+
+- term: sleep_hygiene
+  title: Sleep Hygiene
+  def: "Sleep hygiene is a set of everyday habits and bedroom conditions thought to help people sleep longer and better, such as keeping a regular schedule, limiting caffeine and screens late in the evening, and keeping the bedroom dark, quiet and cool. It is usually taught as advice or education."
+  wiki: Sleep_hygiene
+
+- term: sleep_inertia
+  title: Sleep Inertia
+  def: "Sleep inertia is the grogginess and slowed thinking and movement felt for a while after waking up. It is more likely and lasts longer after long naps or waking from deep sleep, so athletes are often advised to leave some time between a nap and training or competing."
+  wiki: Sleep_inertia
+
+- term: sleep_onset_latency
+  title: Sleep Onset Latency
+  def: "Sleep onset latency is how long it takes to fall asleep after the lights go out. It can be measured objectively, from brain-wave recordings, or estimated by the sleeper in a diary the next morning. A longer latency is one sign that something, such as caffeine or stress, is keeping a person awake."
+  wiki: Sleep_onset_latency
+
+- term: slow_wave_sleep
+  title: Slow-Wave Sleep
+  def: "Slow-wave sleep, also called deep sleep or stage N3, is the deepest stage of non-REM sleep, when brain waves are slow and large and people are hardest to wake. It makes up a larger share of the night when the drive to sleep is high, and it is thought to play a central part in physical restoration. Sleep studies measure how many minutes of it a person gets, and what share of total sleep it makes up."
+  wiki: Slow-wave_sleep
+
+- term: smallest_worthwhile_change
+  title: Smallest Worthwhile Change
+  def: "The smallest worthwhile change is a threshold for deciding whether a difference is big enough to count, often set at 0.2 times the spread (standard deviation) of the measure between people. Sports scientists use it to judge whether an individual's change, or the difference between two conditions, is meaningful rather than trivial. It says nothing by itself about how much of a difference could be measurement error."
+  wiki: Minimal_important_difference
+
+- term: spline_model
+  title: Spline Model
+  def: "A spline model fits a smooth, flexible curve through data by joining short curved pieces end to end, instead of forcing a straight line. In dose–response research it shows how an outcome changes across a range of doses, including where it rises, levels off or falls. The shape follows the data rather than a biological theory, so it describes a pattern without explaining it."
+  wiki: Spline (mathematics)
+
+- term: ssri
+  title: SSRI
+  name: "Selective Serotonin Reuptake Inhibitor (SSRI)"
+  def: "SSRIs are the most widely prescribed class of antidepressant drugs, including fluoxetine and sertraline. They increase the level of the chemical messenger serotonin between nerve cells by slowing its reabsorption."
+  wiki: Selective_serotonin_reuptake_inhibitor
+
+- term: static_stretching
+  title: Static Stretching
+  def: "Static stretching means holding a muscle in a lengthened position for a set time, often around 30 seconds, without bouncing. In active static stretching the person holds the position with their own muscles; in passive static stretching a partner, a strap or gravity holds it while the muscle relaxes."
+  wiki: Stretching
+
+- term: subgroup_analysis
+  title: Subgroup Analysis
+  def: "A subgroup analysis splits the studies or participants in a trial or meta-analysis into groups, such as older and younger people, and estimates the effect separately in each. It can hint that an effect depends on who was studied, but each subgroup is smaller than the whole, so its estimate is less certain, and differences between subgroups can arise by chance or from other ways the groups differ."
+  wiki: Subgroup_analysis
+
+- term: time_under_tension
+  title: Time Under Tension
+  def: "Time under tension is how long a muscle is working during each repetition of an exercise, usually counted in seconds for the lifting, holding and lowering phases. A repetition lifted in 2 seconds and lowered in 3 has a time under tension of about 5 seconds. Training studies often describe it as a tempo, but many don't report it at all."
+
+- term: timed_up_and_go
+  title: Timed Up and Go Test
+  name: "Timed Up and Go (TUG) Test"
+  def: "The Timed Up and Go test measures how long it takes a person to stand up from a chair, walk a short distance (usually three meters), turn, walk back and sit down again. It is used to assess mobility and fall risk in older adults; shorter times are better."
+  wiki: Timed_Up_and_Go_test
+
+- term: training_intensity_distribution
+  title: Training Intensity Distribution
+  def: "Training intensity distribution describes how an endurance athlete's training time is split between easy, moderate and hard effort. Researchers usually define three zones using two physiological thresholds: zone 1 below the first threshold, zone 2 between the two, and zone 3 above the second. Polarized, threshold and pyramidal training are different ways of dividing the time between these zones."
+
+- term: velocity_based_training
+  title: VBT
+  name: "Velocity-Based Training (VBT)"
+  def: "Velocity-based training (VBT) uses a device that measures how fast the bar or weight moves to guide lifting. Because heavier loads move more slowly, bar speed can be used to choose the load for the day, and the drop in speed over a set can be used to decide when to end it. It is a way of adjusting training to the lifter's daily performance without relying on how hard a set feels."
+
+- term: ventilatory_threshold
+  title: Ventilatory Threshold
+  def: "Ventilatory thresholds are exercise intensities at which breathing changes in a measurable way as effort rises, and lactate thresholds are the matching points at which lactate builds up in the blood. The second threshold marks roughly the hardest effort that can be held for a long time: above it, lactate climbs steadily and fatigue comes on quickly. The speed or power at this threshold is often used as a marker of endurance fitness."
+  wiki: Ventilatory_threshold
+
+- term: ventricular_remodeling
+  title: Ventricular Remodeling
+  def: "Ventricular remodeling is a change in the size, shape and function of the heart's ventricles, usually after damage such as a heart attack or in heart failure, when the left ventricle tends to stretch and enlarge. Reverse remodeling is the opposite: the ventricle getting smaller and pumping better, which is a goal of heart failure treatment."
+  wiki: Ventricular_remodeling
+
+- term: wake_after_sleep_onset
+  title: Wake After Sleep Onset
+  name: "Wake After Sleep Onset (WASO)"
+  def: "Wake after sleep onset (WASO) is the total time a person spends awake during the night after first falling asleep. It captures how broken up, or fragmented, sleep is. Many short awakenings can add up to a substantial WASO without the sleeper remembering them."
+
+- term: whey_protein
+  title: Whey Protein
+  def: "Whey protein is the protein in the watery part of milk left over when cheese is made, sold as a powder for shakes. It is digested quickly and is rich in essential amino acids, including leucine, so it is often used in studies of muscle building and recovery. Common forms include whey concentrate, whey isolate (more purified) and whey hydrolysate (partly broken down)."
+  wiki: Whey_protein
+
+- term: within_participant_design
+  title: Within-Participant Design
+  def: "In a within-participant (or within-subject) design, every person receives each of the conditions being compared, for example one leg trained one way and the other leg another way. Each person serves as their own comparison, which removes differences between people, such as genes, diet and sleep, from the comparison and so needs fewer participants. It is less suited to cases where one condition might spill over and affect the other."
+  wiki: Repeated_measures_design
+
+- term: working_memory
+  title: Working Memory
+  def: "Working memory is the ability to hold a small amount of information in mind for a few seconds and work with it, such as remembering a phone number while dialing or doing mental arithmetic. Tests often ask people to repeat a sequence backwards or keep track of a changing series of items."
+  wiki: Working_memory
+
+- term: autonomic_nervous_system
+  title: Autonomic Nervous System
+  def: "The autonomic nervous system runs the body's automatic functions, such as heart rate, breathing, digestion and body temperature, without conscious control. Its sympathetic branch speeds things up for action and stress (\"fight or flight\"), while its parasympathetic branch slows the heart and supports rest and recovery (\"rest and digest\"). After hard exercise the balance shifts back from sympathetic to parasympathetic, and the harder the session, the longer that shift tends to take."
+  wiki: Autonomic_nervous_system
+
+- term: baseline_observation_carried_forward
+  title: BOCF
+  name: "Baseline Observation Carried Forward (BOCF)"
+  def: "Baseline observation carried forward is a way of handling missing data in a trial: anyone who misses a later measurement is counted as if nothing had changed since the start. In weight-loss trials it means dropouts are assumed to have lost no weight. It keeps everyone randomized in the analysis, but can distort comparisons if more people drop out of one group than another."
+  wiki: Analysis_of_clinical_trials
+
+- term: calorie_restriction
+  title: Caloric Restriction
+  def: "Caloric restriction means eating fewer calories than the body uses, usually by a set amount a day or a set percentage below what a person needs to keep their weight steady. In weight-loss trials it is the dieting arm, and it can be prescribed as a calorie target, a percentage cut or a specific low-calorie diet."
+  wiki: Calorie_restriction
+
+- term: computed_tomography
+  title: CT
+  name: "Computed Tomography (CT)"
+  def: "Computed tomography (CT) combines many X-ray images taken from different angles into cross-sectional pictures of the inside of the body. In body-composition research a CT scan can show how much fat sits deep in the abdomen around the organs, separately from fat under the skin. Like MRI, it is treated as one of the most accurate ways to measure visceral fat, but it involves a dose of radiation."
+  wiki: CT_scan
+
+- term: energy_compensation
+  title: Compensation
+  name: "Energy Compensation"
+  def: "In exercise and weight-loss research, compensation is the gap between the weight loss predicted from the calories burned in exercise and the weight actually lost. It can come from eating more, moving less outside of exercise or other changes in how the body uses energy. People who lose less than predicted are sometimes called compensators."
+  wiki: Energy_homeostasis
+
+- term: epworth_sleepiness_scale
+  title: Epworth Sleepiness Scale
+  def: "The Epworth Sleepiness Scale is a short questionnaire that measures daytime sleepiness. People rate how likely they would be to doze off in eight everyday situations, such as reading, watching TV or sitting in a stopped car in traffic, from 0 (would never doze) to 3 (high chance of dozing). The total runs from 0 to 24, with higher scores meaning sleepier days."
+  wiki: Epworth_Sleepiness_Scale
+
+- term: food_frequency_questionnaire
+  title: Food Frequency Questionnaire
+  def: "A food frequency questionnaire asks people how often, and usually in roughly what portions, they ate a list of foods over a past period such as a month or a year. It is cheap and quick for large studies but relies on memory and estimation, so it is poor at detecting small changes in how many calories someone eats."
+  wiki: Food_frequency_questionnaire
+
+- term: insomnia
+  title: Insomnia
+  def: "Insomnia is persistent difficulty falling asleep, staying asleep or waking too early, despite having the chance to sleep, that leaves a person tired or impaired during the day. When it happens at least three nights a week for three months or more, it is called chronic insomnia."
+  wiki: Insomnia
+
+- term: insomnia_severity_index
+  title: Insomnia Severity Index
+  def: "The Insomnia Severity Index is a seven-question survey of how much trouble a person has falling asleep, staying asleep and waking too early, and how much that bothers them and gets in the way of daily life. Each answer is scored 0 to 4, for a total from 0 to 28, with higher scores meaning more severe insomnia."
+
+- term: per_protocol_analysis
+  title: Per-Protocol Analysis
+  def: "A per-protocol analysis includes only the trial participants who stuck closely enough to their assigned treatment, leaving out those who dropped out or didn't follow it. It shows what happens when a treatment is actually done as planned, but because the people left out may differ from those kept, it loses some of the protection that randomization gives."
+  wiki: Analysis_of_clinical_trials
+
+- term: post_lunch_dip
+  title: Post-Lunch Dip
+  def: "The post-lunch dip is the drop in alertness and the rise in sleepiness many people feel in the early afternoon, roughly between 1 and 4 pm. It is partly driven by the body's daily rhythm rather than by lunch itself, and it can show up as slower reactions and poorer performance on some tasks."
+  wiki: Postprandial_somnolence
+
+- term: psqi
+  title: PSQI
+  name: "Pittsburgh Sleep Quality Index (PSQI)"
+  def: "The Pittsburgh Sleep Quality Index (PSQI) is a widely used questionnaire about how well a person has slept over the past month. It covers time to fall asleep, sleep duration, disturbances and daytime effects, and combines them into a score from 0 to 21, where higher means worse sleep. Scores above 5 are commonly taken to indicate poor sleep."
+  wiki: Pittsburgh_Sleep_Quality_Index
+
+- term: random_effects_model
+  title: Random-Effects Model
+  def: "A random-effects model is a way of pooling studies in a meta-analysis that assumes the true effect really differs from study to study, for example because the programs or participants differ. It estimates the average of those effects, giving small studies relatively more weight than a fixed-effect model does. When the studies agree closely, the two models give the same answer."
+  wiki: Random_effects_model
+
+- term: resting_heart_rate
+  title: Resting Heart Rate
+  def: "Resting heart rate is how many times the heart beats per minute when the body is fully at rest, often measured first thing in the morning or during sleep. Fitter people usually have lower resting heart rates. A rate that is higher than a person's usual can be a sign that the body is still recovering from exercise, stress, illness or alcohol."
+  wiki: Heart_rate
+
+- term: shuttle_run_test
+  title: 5-m Shuttle Run Test
+  name: "5-m Shuttle Run Test (5MSRT)"
+  def: "The 5-m shuttle run test is a repeated-sprint test in which a person runs back and forth over short distances marked out from a start line, as far as possible in 30 seconds, and repeats that 30-second bout six times with rests in between. It is usually scored by the highest distance covered in a single bout, the total distance over all six, and a fatigue index that reflects how much performance falls off from bout to bout."
+  wiki: Shuttle_run
+
+- term: very_low_calorie_diet
+  title: Very-Low-Calorie Diet
+  def: "A very-low-calorie diet provides only a few hundred calories a day, usually as liquid meal replacements, for a limited period under medical supervision. It produces rapid weight loss, and people are then moved back to ordinary food. Some of the trials in weight-loss research use one for the first weeks or months."
+  wiki: Very-low-calorie_diet
+
+- term: wait_list_control
+  title: Wait-List Control Group
+  def: "A wait-list control group is a comparison group that receives the program being studied only after the study period, so participants who are waiting can be compared with those already taking part. It controls for the passage of time and repeated testing, but not for the attention, expectations and setting that come with taking part in any program, which an active control group can address."
+  wiki: Waitlist_control_group

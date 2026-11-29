@@ -3,7 +3,7 @@ title: "One Short Night Cut Next-Day Exercise Performance by About 7.6%, Most Cl
 paper_title: "Effects of Acute Sleep Loss on Physical Performance: A Systematic and Meta-Analytical Review"
 seo_title: "How Much Does One Bad Night Hurt Exercise Performance?"
 date: 2026-10-05
-theme: [recovery]
+theme: [sleep]
 doi: 10.1007/s40279-022-01706-y
 paper:
   authors: ["Craven, J.", "McCartney, D.", "Desbrow, B.", "Sabapathy, S.", "Bellinger, P.", "Roberts, L.", "Irwin, C."]

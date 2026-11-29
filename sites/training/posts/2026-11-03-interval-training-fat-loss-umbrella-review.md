@@ -3,7 +3,7 @@ title: "Interval Training Lowered Body Fat Percentage Slightly More Than Steady 
 paper_title: "Efficacy of Interval Training in Improving Body Composition and Adiposity in Apparently Healthy Adults: An Umbrella Review with Meta-Analysis"
 seo_title: "Interval Training vs Steady Cardio for Fat Loss"
 date: 2026-11-03
-theme: [intervals]
+theme: [intervals, fat-loss]
 doi: 10.1007/s40279-024-02070-9
 paper:
   authors: ["Poon, E. T.-C.", "Li, H.-Y.", "Little, J. P.", "Wong, S. H.-S.", "Ho, R. S.-T."]
