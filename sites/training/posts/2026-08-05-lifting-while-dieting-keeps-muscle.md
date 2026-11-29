@@ -3,7 +3,7 @@ title: "Lifting Weights While Dieting Didn't Add Weight Loss, but Kept a Little 
 paper_title: "Effect of resistance exercise on body composition, muscle strength and cardiometabolic health during dietary weight loss in people living with overweight or obesity: a systematic review and meta-analysis"
 seo_title: "Does Lifting Weights While Dieting Keep Muscle?"
 date: 2026-08-05
-theme: [fat-loss, strength-and-health]
+theme: [dieting-and-muscle, strength-and-health]
 doi: 10.1136/bmjsem-2024-002363
 paper:
   authors: ["Binmahfoz, A.", "Dighriri, A.", "Gray, C.", "Gray, S. R."]

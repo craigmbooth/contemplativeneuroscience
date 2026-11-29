@@ -3,7 +3,7 @@ title: "Diet Plus Exercise Lost 1.7 kg More Than Diet Alone After a Year, and Ab
 paper_title: "Diet or Exercise Interventions vs Combined Behavioral Weight Management Programs: A Systematic Review and Meta-Analysis of Direct Comparisons"
 seo_title: "Diet, Exercise or Both for Weight Loss?"
 date: 2026-08-07
-theme: [fat-loss]
+theme: [exercise-vs-diet]
 doi: 10.1016/j.jand.2014.07.005
 paper:
   authors: ["Johns, D. J.", "Hartmann-Boyce, J.", "Jebb, S. A.", "Aveyard, P."]

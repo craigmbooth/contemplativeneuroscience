@@ -3,7 +3,7 @@ title: "Dieting Trimmed More Visceral Fat Overall, but Only Exercise Trials Show
 paper_title: "Dose–response effects of exercise and caloric restriction on visceral adiposity in overweight and obese adults: a systematic review and meta-analysis of randomised controlled trials"
 seo_title: "Visceral Fat: Exercise vs Dieting, Calorie for Calorie"
 date: 2026-08-09
-theme: [fat-loss]
+theme: [exercise-vs-diet]
 doi: 10.1136/bjsports-2022-106304
 paper:
   authors: ["Recchia, F.", "Leung, C. K.", "Yu, A. P.", "Leung, W.", "Yu, D. J.", "Fong, D. Y.", "Montero, D.", "Lee, C.-H.", "Wong, S. H. S.", "Siu, P. M."]

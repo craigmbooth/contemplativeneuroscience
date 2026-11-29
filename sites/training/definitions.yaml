@@ -1381,3 +1381,97 @@
   title: Wait-List Control Group
   def: "A wait-list control group is a comparison group that receives the program being studied only after the study period, so participants who are waiting can be compared with those already taking part. It controls for the passage of time and repeated testing, but not for the attention, expectations and setting that come with taking part in any program, which an active control group can address."
   wiki: Waitlist_control_group
+
+- term: anti_obesity_medication
+  title: Anti-Obesity Medication
+  def: "Anti-obesity medications are prescription drugs used alongside diet and activity to help people lose weight or keep it off. They work in different ways, for example by reducing appetite or by blocking the absorption of some of the fat in food. Some, such as sibutramine, have since been withdrawn from the market."
+  wiki: Anti-obesity_medication
+
+- term: bariatric_surgery
+  title: Bariatric Surgery
+  def: "Bariatric surgery is weight-loss surgery on the stomach or intestines, such as gastric bypass (rerouting food past most of the stomach and part of the small intestine) or sleeve gastrectomy (removing most of the stomach). It produces large and lasting weight loss in people with severe obesity, but it is invasive and cannot easily be reversed."
+  wiki: Bariatric_surgery
+
+- term: doubly_labeled_water
+  title: Doubly Labeled Water
+  def: "Doubly labeled water is a method for measuring how many calories a person burns in daily life, usually over one to two weeks. The person drinks water in which some hydrogen and oxygen atoms are swapped for heavier, harmless versions, and urine samples show how fast each is lost; the difference reveals how much carbon dioxide the body made, and so how much energy it used. It is considered the most accurate way to measure total energy expenditure outside a lab."
+  wiki: Doubly_labeled_water
+
+- term: false_discovery_rate
+  title: False Discovery Rate
+  def: "The false discovery rate is the share of 'significant' results in a set of tests that are expected to be flukes. When a study runs many comparisons, some will pass p < 0.05 by chance, so researchers can set a stricter threshold for each test (often with the Benjamini-Hochberg procedure) to keep that share below a chosen level, such as 10%."
+  wiki: False_discovery_rate
+
+- term: ghrelin
+  title: Ghrelin
+  def: "Ghrelin is a hormone made mainly in the stomach that rises before meals and falls after eating, and is thought to stimulate hunger. It circulates in two forms: acylated ghrelin, the form generally considered to drive appetite, and desacylated ghrelin. Studies of exercise and appetite often measure it in blood samples."
+  wiki: Ghrelin
+
+- term: glp1_receptor_agonist
+  title: GLP-1 Receptor Agonist
+  def: "GLP-1 receptor agonists are drugs that mimic GLP-1, a gut hormone released after eating, which boosts insulin release and reduces appetite. Semaglutide and liraglutide are examples; newer drugs such as tirzepatide and retatrutide also act on the receptors for other gut hormones. They are used to treat type 2 diabetes and obesity."
+  wiki: GLP-1_receptor_agonist
+
+- term: glp_1
+  title: GLP-1
+  name: "Glucagon-Like Peptide-1 (GLP-1)"
+  def: "Glucagon-like peptide-1 (GLP-1) is a hormone released by the gut after eating. It is thought to promote fullness and it boosts the release of insulin to help control blood sugar after a meal. Drugs that mimic it are used to treat type 2 diabetes and obesity."
+  wiki: Glucagon-like_peptide-1
+
+- term: glycemic_index
+  title: Glycemic Index
+  name: "Glycemic Index (GI)"
+  def: "The glycemic index ranks carbohydrate foods by how quickly and how far they raise blood sugar compared with pure glucose. Low-GI foods, such as beans and many whole grains, raise it slowly; high-GI foods, such as white bread, raise it quickly. Low-GI diets are sometimes tested for weight control on the idea that they keep people fuller."
+  wiki: Glycemic_index
+
+- term: last_observation_carried_forward
+  title: LOCF
+  name: "Last Observation Carried Forward (LOCF)"
+  def: "Last observation carried forward is a way of handling missing data in a trial: anyone who drops out is counted as if their last measured value had stayed the same until the end. In weight-loss trials it assumes dropouts kept the weight they had when last weighed, which can make a treatment look better than it is if people tend to regain weight after leaving."
+  wiki: Last_observation_carried_forward
+
+- term: meal_replacement
+  title: Meal Replacement
+  def: "A meal replacement is a ready-made shake, bar or soup with a fixed number of calories and added vitamins and minerals, eaten in place of an ordinary meal. In weight-loss research it is used to cut and control calories, either for every meal during a very-low-calorie diet or for one or two meals a day afterwards."
+  wiki: Meal_replacement
+
+- term: metabolic_adaptation
+  title: Metabolic Adaptation
+  name: "Metabolic Adaptation (Adaptive Thermogenesis)"
+  def: "Metabolic adaptation is a drop in the calories the body burns that is larger than expected from the tissue a person has lost. Researchers estimate it by predicting energy use from body composition (and often age and sex) and checking whether measured energy use falls below that prediction. It is commonly seen after weight loss, especially from dieting."
+  wiki: Adaptive_thermogenesis
+
+- term: neat
+  title: NEAT
+  name: "Non-Exercise Activity Thermogenesis (NEAT)"
+  def: "Non-exercise activity thermogenesis is the energy spent on everyday movement other than deliberate exercise: walking around, standing, doing chores, fidgeting. It varies a lot between people and can change when they start exercising, which is one way the body may offset some of the calories burned in workouts."
+  wiki: Non-exercise_activity_thermogenesis
+
+- term: peptide_yy
+  title: PYY
+  name: "Peptide YY (PYY)"
+  def: "Peptide YY (PYY) is a hormone released by cells in the gut after eating that is thought to help signal fullness and reduce appetite. Its level in the blood rises after meals. Appetite studies measure it as one of several gut hormones linked to hunger and satiety."
+  wiki: Peptide_YY
+
+- term: resting_energy_expenditure
+  title: Resting Energy Expenditure
+  name: "Resting Energy Expenditure (REE)"
+  def: "Resting energy expenditure is the number of calories the body burns while awake and at rest, keeping the heart, lungs, brain and other organs running. It makes up the largest share of daily energy use for most people and is closely tied to body size, especially fat-free mass."
+  wiki: Resting_metabolic_rate
+
+- term: room_calorimeter
+  title: Room Calorimeter
+  name: "Whole-Room Calorimeter (Metabolic Chamber)"
+  def: "A whole-room calorimeter, or metabolic chamber, is a small sealed room, furnished like a simple bedroom, in which a person stays for a day or more while the oxygen they use and the carbon dioxide they breathe out are measured continuously. From these gases researchers calculate how many calories the person burns, minute by minute, including at rest and during sleep. It measures energy use precisely, but only in the confined setting of the room."
+  wiki: Indirect_calorimetry
+
+- term: satiety
+  title: Satiety
+  def: "Satiety is the feeling of fullness that follows a meal and holds off hunger until the next one. Appetite researchers measure it by asking people to rate hunger and fullness after eating, or by seeing how much less they eat at a later meal after a filling snack. Stronger satiety means a meal keeps hunger away for longer."
+  wiki: Satiety
+
+- term: three_factor_eating_questionnaire
+  title: TFEQ
+  name: "Three-Factor Eating Questionnaire (TFEQ)"
+  def: "The Three-Factor Eating Questionnaire is a widely used self-report questionnaire about eating habits and attitudes. It scores three traits: restraint (deliberately holding back on food to control weight), disinhibition (overeating when restraint breaks down, for example when stressed or faced with tempting food) and susceptibility to hunger (how often hunger drives eating). A version of it is also called the Eating Inventory."
+  wiki: Three-Factor_Eating_Questionnaire

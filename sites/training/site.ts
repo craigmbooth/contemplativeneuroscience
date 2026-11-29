@@ -23,7 +23,7 @@ export default {
     { parent: 'cardio', themes: ['intervals', 'fitness-and-longevity', 'lifting-and-cardio'] },
     { parent: 'supplements', themes: ['creatine', 'protein', 'caffeine'] },
     { parent: 'recovery', themes: ['cold-and-heat', 'sleep'] },
-    { title: 'Fat Loss', themes: ['fat-loss'] },
+    { parent: 'fat-loss', themes: ['exercise-vs-diet', 'dieting-and-muscle', 'appetite-and-compensation'] },
   ],
   // No analyticsId or MailerLite form yet: set them up for this site and add them here.
   newsletter: {

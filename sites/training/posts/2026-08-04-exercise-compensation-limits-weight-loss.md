@@ -3,7 +3,7 @@ title: "More Cardio Didn't Mean More Weight Loss: The Highest Dose Lost About Ha
 paper_title: "Changes in Weight, Waist Circumference and Compensatory Responses with Different Doses of Exercise among Sedentary, Overweight Postmenopausal Women"
 seo_title: "More Cardio Didn't Mean More Weight Loss in This Trial"
 date: 2026-08-04
-theme: [fat-loss, cardio]
+theme: [appetite-and-compensation, cardio]
 doi: 10.1371/journal.pone.0004515
 paper:
   authors: ["Church, T. S.", "Martin, C. K.", "Thompson, A. M.", "Earnest, C. P.", "Mikus, C. R.", "Blair, S. N."]

@@ -163,7 +163,7 @@ Abstract the sport into the shapes the references already use. Combine one flat 
 
 Keep the collage element free of notation: engravings of objects, concentric rings, ruled guide lines and contour lines work; molecule diagrams, chemical structures and labelled technical drawings don't, because Midjourney fills them with chemical symbols and lettering. For supplements especially, suggest the substance with shapes (dots, crystals, a scoop), not chemistry.
 
-Themes are grouped: four parents (Strength, Cardio, Supplements, Recovery), each with sub-themes, plus Fat Loss on its own (`site.themeGroups` in `sites/training/site.ts`). A sub-theme's image should look related to its parent's, for example sharing the parent's leading ink: vermilion for Strength and its topics, mustard for Supplements and its topics, sky blue for Cardio and its topics, teal for Recovery and its topics, burnt orange for Fat Loss.
+Themes are grouped: four parents (Strength, Cardio, Supplements, Recovery), each with sub-themes, plus Fat Loss (a parent with three topics) (`site.themeGroups` in `sites/training/site.ts`). A sub-theme's image should look related to its parent's, for example sharing the parent's leading ink: vermilion for Strength and its topics, mustard for Supplements and its topics, sky blue for Cardio and its topics, teal for Recovery and its topics, burnt orange for Fat Loss.
 
 | Theme (`theme_key`) | Motif ideas | Collage element ideas |
 |---|---|---|
@@ -183,7 +183,10 @@ Themes are grouped: four parents (Strength, Cardio, Supplements, Recovery), each
 | Recovery (`recovery`), parent of Cold and Heat | **Made:** a pale half-moon setting into a deep teal bowl of nested arcs, with a fine line of a reclining figure inside (a white border was cropped off) | A faint engraving of a resting figure's outline reduced to a single curved line |
 | Cold and Heat (`cold-and-heat`), under Recovery | **Made:** a disc split down the middle, teal with fine ripple lines on the left and vermilion with wavy heat lines on the right | A faint unlabeled engraving of a thermometer |
 | Sleep (`sleep`), under Recovery | A crescent moon resting over slow teal and deep navy wave bands, with a few small cream star dots | A faint engraving of a closed eye reduced to a single curved line with lashes |
-| Fat Loss (`fat-loss`), its own group | **Made:** a large vermilion sun followed by three shrinking orange discs along a navy horizon, with a small engraved balance scale at the left | A faint unlabeled engraving of an old balance scale |
+| Fat Loss (`fat-loss`), parent of Exercise Versus Diet, Keeping Muscle While Dieting, and Appetite and Compensation | **Made:** a large vermilion sun followed by three shrinking orange discs along a navy horizon, with a small engraved balance scale at the left | A faint unlabeled engraving of an old balance scale |
+| Exercise Versus Diet (`exercise-vs-diet`), under Fat Loss | **Made:** a vermilion disc and a mustard disc side by side on a navy beam balanced on a navy triangle, on cream | A faint engraving of a pair of old weighing pans |
+| Keeping Muscle While Dieting (`dieting-and-muscle`), under Fat Loss | **Made:** a solid vermilion column standing through a thin orange ring on a mustard ground, above a navy base with a faint muscle engraving | A faint unlabeled anatomical engraving of a muscle |
+| Appetite and Compensation (`appetite-and-compensation`), under Fat Loss | **Made:** a vermilion wave curling back on itself to a small mustard disc, with a tiny engraved pendulum, on pale blue above navy (a cream border was cropped off) | A faint engraving of a pendulum mid-swing |
 
 ### Avoid
 
@@ -216,7 +219,7 @@ Once a few covers exist that you like, use two or three of them as `--sref` styl
 
 **Style references (`--sref`) in practice:**
 
-- **Which images:** references from the same family, so siblings share inks and line work. Strength and its topics: `hypertrophy` and `strength-and-health` (vermilion). Supplements and its topics (Creatine, Protein, Caffeine): `supplements` and `creatine` (mustard). Cardio and its topics (Intervals, Fitness and Longevity, Lifting and Cardio): whichever of them is made first (sky blue). Recovery, Cold and Heat, and Sleep: `recovery` and `cold-and-heat` (teal). Fat Loss: none yet in its family; a light reference (`--sw 50`) to any finished image keeps the paper texture.
+- **Which images:** references from the same family, so siblings share inks and line work. Strength and its topics: `hypertrophy` and `strength-and-health` (vermilion). Supplements and its topics (Creatine, Protein, Caffeine): `supplements` and `creatine` (mustard). Cardio and its topics (Intervals, Fitness and Longevity, Lifting and Cardio): whichever of them is made first (sky blue). Recovery, Cold and Heat, and Sleep: `recovery` and `cold-and-heat` (teal). Fat Loss and its topics: `fat-loss` (burnt orange).
 - **Order:** make a parent's image with its sub-themes' images as references, or the first of a family and then use it for the rest. Intervals waits for Cardio.
 - **Weight (`--sw`):** about 150 for a sibling in the same family; about 50 when borrowing only paper texture and print feel from another family (for example a Supplements image behind a Strength prompt).
 - **Ground:** references pull the ground colour with them. Cream references make a navy banner come out light, and the navy banner makes a cream theme image come out dark. When the ground differs, keep the weight low (80–100), state the ground firmly in the prompt and add the wrong ground to `--no` (`cream background`).
